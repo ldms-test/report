@@ -3,5 +3,5 @@ type: test
 branch: main
 ldmsCommitId8: 8184392c
 name: papi_sampler_test
-status: queued
+status: passed
 ---
