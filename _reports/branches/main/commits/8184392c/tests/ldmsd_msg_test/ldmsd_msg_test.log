@@ -1,0 +1,34 @@
+Sat Dec  5 01:36:19 AM CST 2026 DEBUG TARGET_PID: 234418
+Sat Dec  5 01:36:19 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/8184392c//tests/ldmsd_msg_test/ldmsd_msg_test.log
+T_END: 1796457079
+2026-12-05 01:36:19,976 TADA INFO starting test `ldmsd_msg_test`
+2026-12-05 01:36:19,977 TADA INFO   test-id: 6e7d359a897b18e42997754ffb2424eb711b0713cf370b3b829380febd93ecc8
+2026-12-05 01:36:19,977 TADA INFO   test-suite: LDMSD
+2026-12-05 01:36:19,977 TADA INFO   test-name: ldmsd_msg_test
+2026-12-05 01:36:19,977 TADA INFO   test-user: ldms-test
+2026-12-05 01:36:19,977 TADA INFO   commit-id: 8184392c7b6df805d3e3d395de57e10970db7a98
+2026-12-05 01:36:19,977 __main__ INFO -- Get or create the cluster --
+2026-12-05 01:36:33,645 __main__ INFO -- Start daemons --
+2026-12-05 01:36:52,156 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-05 01:36:54,156 root INFO starting python /tada-src/python/pypubsub.py on ldms-test-ldmsd_msg_test-8184392-new 
+2026-12-05 01:36:56,360 root INFO starting python /tada-src/python/pypubsub.py on ldms-test-ldmsd_msg_test-8184392-agg-2 
+2026-12-05 01:37:05,658 TADA INFO assertion 1, Check data from old ldmsd_stream at agg-1: , passed
+2026-12-05 01:37:05,658 TADA INFO assertion 2, Check data from old ldmsd_stream at agg-2: , passed
+2026-12-05 01:37:05,659 TADA INFO assertion 3, Check data from old ldmsd_stream at the last subscriber: , passed
+2026-12-05 01:37:05,659 TADA INFO assertion 4, Check data from the matching new ldms msg at agg-1: , passed
+2026-12-05 01:37:05,659 TADA INFO assertion 5, Check data from the matching new ldms msg at agg-2: , passed
+2026-12-05 01:37:05,659 TADA INFO assertion 6, Check data from the matching new ldms msg at the last subscriber: , passed
+2026-12-05 01:37:05,659 TADA INFO assertion 7, Check data from the non-matching new ldms stream at agg-1: , passed
+2026-12-05 01:37:05,659 TADA INFO assertion 8, Check data from the non-matching new ldms stream at agg-2: , passed
+2026-12-05 01:37:05,659 TADA INFO assertion 9, Check data from the non-matching new ldms stream at last subscriber: , passed
+2026-12-05 01:37:06,022 TADA INFO assertion 10, Check msg_stats before stream data transfer: , passed
+2026-12-05 01:37:06,022 TADA INFO assertion 11, Check msg_client_stats before stream data transfer: , passed
+2026-12-05 01:37:06,023 TADA INFO assertion 12, Check msg_stats after stream data transfer: , passed
+2026-12-05 01:37:06,023 TADA INFO assertion 13, Check msg_client_stats after stream data transfer: , passed
+2026-12-05 01:37:09,240 TADA INFO assertion 14, Publishing completed with a status after msg_disable: , passed
+2026-12-05 01:37:09,240 TADA INFO assertion 15, No data is propagated after msg_disable: , passed
+2026-12-05 01:37:09,741 TADA INFO assertion 16, Publisher synchronously failed afterward: , passed
+2026-12-05 01:37:09,741 root INFO starting python /tada-src/python/pypubsub.py on ldms-test-ldmsd_msg_test-8184392-new 
+2026-12-05 01:37:12,445 TADA INFO assertion 17, New publisher synchronously failed: , passed
+2026-12-05 01:37:12,447 TADA INFO test ldmsd_msg_test ended
+234418 exited
