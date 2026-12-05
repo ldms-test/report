@@ -1,0 +1,16 @@
+Sat Dec  5 01:35:33 AM CST 2026 DEBUG TARGET_PID: 230399
+Sat Dec  5 01:35:33 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/8184392c//tests/ldmsd_long_config_test/ldmsd_long_config_test.log
+T_END: 1796457033
+2026-12-05 01:35:34,771 TADA INFO starting test `ldmsd_long_config_line`
+2026-12-05 01:35:34,771 TADA INFO   test-id: 05ad7499db1a5595fe8fdd94b3d41b843e00b97ecd2ddc8f13719608c0f34a18
+2026-12-05 01:35:34,771 TADA INFO   test-suite: LDMSD
+2026-12-05 01:35:34,771 TADA INFO   test-name: ldmsd_long_config_line
+2026-12-05 01:35:34,771 TADA INFO   test-user: ldms-test
+2026-12-05 01:35:34,771 TADA INFO   commit-id: 8184392c7b6df805d3e3d395de57e10970db7a98
+2026-12-05 01:35:34,772 __main__ INFO ---Get or create the cluster --
+2026-12-05 01:35:46,752 __main__ INFO --- Start daemons ---
+2026-12-05 01:36:10,423 TADA INFO assertion 1, LDMSD correctly processes a config line in a config file: LDMSD processed the long config line in the config file correctly., passed
+2026-12-05 01:36:10,701 TADA INFO assertion 2, LDMSD correctly handle a config line from ldmsd_controller: LDMSD receives the correct message from ldmsd_controller., passed
+2026-12-05 01:36:10,987 TADA INFO assertion 3, LDMSD correctly handle a config line from ldmsctl: LDMSD receives the correct message from ldmsctl., passed
+2026-12-05 01:36:10,989 TADA INFO test ldmsd_long_config_line ended
+230399 exited
