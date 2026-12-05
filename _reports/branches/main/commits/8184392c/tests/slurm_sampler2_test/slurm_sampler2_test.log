@@ -1,0 +1,31 @@
+Sat Dec  5 02:41:14 AM CST 2026 DEBUG TARGET_PID: 514511
+Sat Dec  5 02:41:14 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/8184392c//tests/slurm_sampler2_test/slurm_sampler2_test.log
+T_END: 1796460974
+2026-12-05 02:41:15,674 TADA INFO starting test `slurm_sampler2_test`
+2026-12-05 02:41:15,674 TADA INFO   test-id: 9608a7da24d43403859aced597bf3dbe342b957ca737150cb232d8b84548efcb
+2026-12-05 02:41:15,674 TADA INFO   test-suite: LDMSD
+2026-12-05 02:41:15,674 TADA INFO   test-name: slurm_sampler2_test
+2026-12-05 02:41:15,674 TADA INFO   test-user: ldms-test
+2026-12-05 02:41:15,675 TADA INFO   commit-id: 8184392c7b6df805d3e3d395de57e10970db7a98
+2026-12-05 02:41:15,675 __main__ INFO -- Get or create the cluster --
+2026-12-05 02:41:32,699 __main__ INFO -- Add users --
+2026-12-05 02:41:34,046 __main__ INFO -- Preparing job script & programs --
+2026-12-05 02:41:34,317 __main__ INFO -- Start daemons --
+2026-12-05 02:42:22,377 TADA INFO assertion 1, Processing the stream data from slurm_notifier: The metric values are as expected on all nodes., passed
+2026-12-05 02:42:27,676 TADA INFO assertion 2.1, Deleting completed jobs -- job_init: The metric values are as expected on all nodes., passed
+2026-12-05 02:42:30,978 TADA INFO assertion 2.2, Deleting completed jobs -- step_init: The metric values are as expected on all nodes., passed
+2026-12-05 02:42:34,282 TADA INFO assertion 2.3, Deleting completed jobs -- task_init: The metric values are as expected on all nodes., passed
+2026-12-05 02:42:37,600 TADA INFO assertion 2.4, Deleting completed jobs -- task_exit: The metric values are as expected on all nodes., passed
+2026-12-05 02:42:40,899 TADA INFO assertion 2.5, Deleting completed jobs -- job_exit: The metric values are as expected on all nodes., passed
+2026-12-05 02:42:46,204 TADA INFO assertion 3.1, Expanding the set heap -- job_init: The metric values are as expected on all nodes., passed
+2026-12-05 02:42:49,527 TADA INFO assertion 3.2, Expanding the set heap -- step_init: The metric values are as expected on all nodes., passed
+2026-12-05 02:42:53,422 TADA INFO assertion 3.3, Expanding the set heap -- task_init: The metric values are as expected on all nodes., passed
+2026-12-05 02:42:57,316 TADA INFO assertion 3.4, Expanding the set heap -- task_exit: The metric values are as expected on all nodes., passed
+2026-12-05 02:43:00,624 TADA INFO assertion 3.5, Expanding the set heap -- job_exit: The metric values are as expected on all nodes., passed
+2026-12-05 02:43:05,054 TADA INFO assertion 4.1, Multi-tenant -- job_init: The metric values are as expected on all nodes., passed
+2026-12-05 02:43:06,344 TADA INFO assertion 4.2, Multi-tenant -- step_init: The metric values are as expected on all nodes., passed
+2026-12-05 02:43:08,032 TADA INFO assertion 4.3, Multi-tenant -- task_init: The metric values are as expected on all nodes., passed
+2026-12-05 02:43:09,745 TADA INFO assertion 4.4, Multi-tenant -- task_exit: The metric values are as expected on all nodes., passed
+2026-12-05 02:43:11,041 TADA INFO assertion 4.5, Multi-tenant -- job_exit: The metric values are as expected on all nodes., passed
+2026-12-05 02:43:11,042 TADA INFO test slurm_sampler2_test ended
+514511 exited
