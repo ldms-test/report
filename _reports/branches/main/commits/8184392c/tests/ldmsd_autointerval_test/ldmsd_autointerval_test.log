@@ -1,0 +1,25 @@
+Sat Dec  5 01:21:41 AM CST 2026 DEBUG TARGET_PID: 162977
+Sat Dec  5 01:21:41 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/8184392c//tests/ldmsd_autointerval_test/ldmsd_autointerval_test.log
+T_END: 1796456201
+2026-12-05 01:21:42,554 TADA INFO starting test `ldmsd_autointerval_test`
+2026-12-05 01:21:42,554 TADA INFO   test-id: 5c7d9ae0cb62c8bf4d5dc320dcfed8b4f63603b0b177309639e7f99ec1b8489f
+2026-12-05 01:21:42,554 TADA INFO   test-suite: LDMSD
+2026-12-05 01:21:42,554 TADA INFO   test-name: ldmsd_autointerval_test
+2026-12-05 01:21:42,554 TADA INFO   test-user: ldms-test
+2026-12-05 01:21:42,554 TADA INFO   commit-id: 8184392c7b6df805d3e3d395de57e10970db7a98
+2026-12-05 01:21:42,554 __main__ INFO -- Get or create the cluster --
+2026-12-05 01:21:54,582 __main__ INFO -- Start daemons --
+2026-12-05 01:22:12,245 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-05 01:22:17,949 TADA INFO assertion 1, start all daemons and interactive controller: OK, passed
+2026-12-05 01:22:18,584 TADA INFO assertion 2, verify sampling interval and update hints: verified, passed
+2026-12-05 01:22:18,584 __main__ INFO Let them run for a while to collect data ...
+2026-12-05 01:22:28,584 __main__ INFO Setting sample interval to 1000000 ...
+2026-12-05 01:22:32,008 TADA INFO assertion 3, set and verify 2nd sampling interval / update hints: verified, passed
+2026-12-05 01:22:32,008 __main__ INFO Let them run for a while to collect data ...
+2026-12-05 01:22:42,008 __main__ INFO Setting sample interval to 2000000 ...
+2026-12-05 01:22:45,433 TADA INFO assertion 4, set and verify 3rd sampling interval / update hints: verified, passed
+2026-12-05 01:22:45,433 __main__ INFO Let them run for a while to collect data ...
+2026-12-05 01:22:55,507 TADA INFO assertion 5, verify SOS data: timestamp differences in SOS show all 3 intervals, passed
+2026-12-05 01:22:55,559 TADA INFO assertion 6, verify 'oversampled' in the agg2 log: OK, passed
+2026-12-05 01:22:55,561 TADA INFO test ldmsd_autointerval_test ended
+162977 exited
