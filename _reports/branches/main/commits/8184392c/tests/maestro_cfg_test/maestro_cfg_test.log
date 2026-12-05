@@ -1,0 +1,21 @@
+Sat Dec  5 02:21:13 AM CST 2026 DEBUG TARGET_PID: 429863
+Sat Dec  5 02:21:13 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/8184392c//tests/maestro_cfg_test/maestro_cfg_test.log
+T_END: 1796459773
+2026-12-05 02:21:14,575 TADA INFO starting test `maestro_cfg_test`
+2026-12-05 02:21:14,575 TADA INFO   test-id: a0fbe638a4484d787160383f5cfb6b8f02dab44d6d0b9b659e41e9d879039eda
+2026-12-05 02:21:14,575 TADA INFO   test-suite: LDMSD
+2026-12-05 02:21:14,575 TADA INFO   test-name: maestro_cfg_test
+2026-12-05 02:21:14,575 TADA INFO   test-user: ldms-test
+2026-12-05 02:21:14,575 TADA INFO   commit-id: 8184392c7b6df805d3e3d395de57e10970db7a98
+2026-12-05 02:21:25,226 __main__ INFO -- Get or create cluster --
+2026-12-05 02:21:52,804 __main__ INFO -- Start daemons --
+2026-12-05 02:23:23,594 __main__ INFO ... make sure ldmsd's are up
+2026-12-05 02:23:29,481 TADA INFO assertion 1, load maestro etcd cluster: etcd cluster loaded successfully, passed
+2026-12-05 02:23:51,485 TADA INFO assertion 2, config ldmsd cluster with maestro: Maestro ldmsd configuration successful, passed
+2026-12-05 02:23:52,645 TADA INFO assertion 3, verify sampler daemons: OK, passed
+2026-12-05 02:23:53,093 TADA INFO assertion 4, verify L1 aggregator daemons: OK, passed
+2026-12-05 02:23:53,278 TADA INFO assertion 5, verify L2 aggregator daemon: OK, passed
+2026-12-05 02:23:53,612 TADA INFO assertion 6, verify data storage: OK, passed
+---Wait for config to write to file---
+2026-12-05 02:23:53,614 TADA INFO test maestro_cfg_test ended
+429863 exited
