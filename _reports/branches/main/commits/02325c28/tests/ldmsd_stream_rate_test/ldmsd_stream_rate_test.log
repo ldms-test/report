@@ -1,0 +1,20 @@
+Sun Dec  6 01:38:30 AM CST 2026 DEBUG TARGET_PID: 570286
+Sun Dec  6 01:38:30 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/02325c28//tests/ldmsd_stream_rate_test/ldmsd_stream_rate_test.log
+T_END: 1796543610
+2026-12-06 01:38:31,829 TADA INFO starting test `ldmsd_stream_rate_test`
+2026-12-06 01:38:31,829 TADA INFO   test-id: 0a1f6bd828c31452d660e26b3fc32f89a2266e001aad721268dbd2797df2184b
+2026-12-06 01:38:31,829 TADA INFO   test-suite: LDMSD
+2026-12-06 01:38:31,829 TADA INFO   test-name: ldmsd_stream_rate_test
+2026-12-06 01:38:31,829 TADA INFO   test-user: ldms-test
+2026-12-06 01:38:31,829 TADA INFO   commit-id: 02325c28d17f99c2518ae90e367095331f8d7ef7
+2026-12-06 01:38:31,829 __main__ INFO -- Get or create the cluster --
+2026-12-06 01:38:42,063 __main__ INFO -- Start daemons --
+2026-12-06 01:38:57,287 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-06 01:38:59,287 root INFO starting python /tada-src/python/pypubsub.py on ldms-test-ldmsd_stream_rate_test-02325c2-samp 
+2026-12-06 01:39:01,490 root INFO starting python /tada-src/python/pypubsub.py on ldms-test-ldmsd_stream_rate_test-02325c2-agg-1 
+2026-12-06 01:39:14,201 TADA INFO assertion 1, Sampler cannot publish all data (prdcr rate limit): received msg data 34 is limited by prdcr rx_rate, passed
+2026-12-06 01:39:14,201 TADA INFO assertion 2, After the wait, the sampler can publish: msg data received, passed
+2026-12-06 01:39:14,201 TADA INFO assertion 3, Sampler cannot publish all data (msg rate limit): received msg data 34 is limited by msg rx_rate, passed
+2026-12-06 01:39:14,201 TADA INFO assertion 4, After the wait, the sampler can publish: msg data received, passed
+2026-12-06 01:39:14,202 TADA INFO test ldmsd_stream_rate_test ended
+570286 exited
