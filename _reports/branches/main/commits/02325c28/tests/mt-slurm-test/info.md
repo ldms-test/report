@@ -3,5 +3,5 @@ type: test
 branch: main
 ldmsCommitId8: 02325c28
 name: mt-slurm-test
-status: queued
+status: passed
 ---
