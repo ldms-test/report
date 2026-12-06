@@ -1,0 +1,23 @@
+Sun Dec  6 02:30:58 AM CST 2026 DEBUG TARGET_PID: 1002215
+Sun Dec  6 02:30:58 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/5f9439cc//tests/dump_cfg_test/dump_cfg_test.log
+T_END: 1796546758
+2026-12-06 02:30:59,666 TADA INFO starting test `dump_cfg_test`
+2026-12-06 02:30:59,666 TADA INFO   test-id: 9286e94180be7612d81d847fc62c6d6c48e5fa2a9b29c465e6c829d5f115a228
+2026-12-06 02:30:59,666 TADA INFO   test-suite: LDMSD
+2026-12-06 02:30:59,667 TADA INFO   test-name: dump_cfg_test
+2026-12-06 02:30:59,667 TADA INFO   test-user: ldms-test
+2026-12-06 02:30:59,667 TADA INFO   commit-id: 5f9439ccd424e0602c737d3c351f6445cbab9805
+2026-12-06 02:30:59,667 __main__ INFO -- Get or create the cluster --
+2026-12-06 02:31:13,247 __main__ INFO -- Start daemons --
+2026-12-06 02:31:39,257 __main__ INFO -- Begin the test --
+2026-12-06 02:31:41,637 TADA INFO assertion 1.1, Specify the command-line options: The generated configuration is as expected., passed
+2026-12-06 02:31:44,017 TADA INFO assertion 1.2, Specify host at the command-line: The generated configuration is as expected., passed
+2026-12-06 02:31:46,386 TADA INFO assertion 1.3, Specify auth_opt at the command-line: The generated configuration is as expected., passed
+2026-12-06 02:31:48,816 TADA INFO assertion 2.1, Specify the command-line options in a configuration file: The generated configuration is as expected., passed
+2026-12-06 02:31:51,241 TADA INFO assertion 3.1, Sampler configuration commands: The generated configuration is as expected., passed
+2026-12-06 02:31:53,680 TADA INFO assertion 3.2, Sampler configuration commands with plugin-specific attributes: The generated configuration is as expected., passed
+2026-12-06 02:31:56,145 TADA INFO assertion 4.1, Simple aggregator configuration commands: The generated configuration is as expected., passed
+2026-12-06 02:31:58,612 TADA INFO assertion 5.1, prdcr_subscribe configuration commands: The generated configuration is as expected., passed
+2026-12-06 02:31:58,655 __main__ INFO --- done ---
+2026-12-06 02:31:58,656 TADA INFO test dump_cfg_test ended
+1002215 exited
