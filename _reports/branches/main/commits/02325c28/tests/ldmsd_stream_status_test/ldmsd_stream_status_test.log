@@ -1,0 +1,28 @@
+Sun Dec  6 01:39:22 AM CST 2026 DEBUG TARGET_PID: 575201
+Sun Dec  6 01:39:22 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/02325c28//tests/ldmsd_stream_status_test/ldmsd_stream_status_test.log
+T_END: 1796543662
+2026-12-06 01:39:23,371 __main__ INFO -- Get or create the cluster --
+2026-12-06 01:39:23,371 TADA INFO starting test `ldmsd_stream_status`
+2026-12-06 01:39:23,371 TADA INFO   test-id: c110e288b534accbddd20d1ad86b9b014a1217e7fd7a5fd62c5da50d144e6afb
+2026-12-06 01:39:23,371 TADA INFO   test-suite: LDMSD
+2026-12-06 01:39:23,371 TADA INFO   test-name: ldmsd_stream_status
+2026-12-06 01:39:23,371 TADA INFO   test-user: ldms-test
+2026-12-06 01:39:23,372 TADA INFO   commit-id: 02325c28d17f99c2518ae90e367095331f8d7ef7
+2026-12-06 01:39:35,562 __main__ INFO -- Start daemons --
+2026-12-06 01:39:58,483 __main__ INFO waiting ... for all LDMSDs to start
+2026-12-06 01:39:58,640 __main__ INFO All LDMSDs are up.
+2026-12-06 01:39:58,798 TADA INFO assertion 1, No Stream data: {} == {}, passed
+2026-12-06 01:39:59,047 TADA INFO assertion 2, stream_status -- one stream message: {'foo': {'mode': 'not subscribed', 'pub': {}, 'recv': {'first_ts': 1796542798, 'last_ts': 1796542798, 'count': 1, 'total_bytes': 6}, 'publishers': {}}, '_OVERALL_': {'pub': {}, 'recv': {'first_ts': 1796542798, 'last_ts': 1796542798, 'count': 1, 'total_bytes': 6}}} == {'foo': {'mode': 'not subscribed', 'recv': {'count': 1, 'total_bytes': 6, 'first_ts': 1796542798, 'last_ts': 1796542798}, 'pub': {}, 'publishers': {}}, '_OVERALL_': {'recv': {'count': 1, 'total_bytes': 6, 'first_ts': 1796542798, 'last_ts': 1796542798}, 'pub': {}}}, passed
+2026-12-06 01:40:00,370 TADA INFO assertion 3, stream_status --  multiple stream messages: {'foo': {'mode': 'not subscribed', 'pub': {}, 'recv': {'first_ts': 1796542798, 'last_ts': 1796542800, 'count': 3, 'total_bytes': 18, 'count/sec': 1.5, 'bytes/sec': 9.0}, 'publishers': {}}, '_OVERALL_': {'pub': {}, 'recv': {'first_ts': 1796542798, 'last_ts': 1796542800, 'count': 3, 'total_bytes': 18, 'count/sec': 1.5, 'bytes/sec': 9.0}}} == {'foo': {'mode': 'not subscribed', 'recv': {'count': 3, 'total_bytes': 18, 'first_ts': 1796542798, 'last_ts': 1796542800, 'bytes/sec': 9.0, 'count/sec': 1.5}, 'pub': {}, 'publishers': {}}, '_OVERALL_': {'recv': {'count': 3, 'total_bytes': 18, 'first_ts': 1796542798, 'last_ts': 1796542800, 'bytes/sec': 9.0, 'count/sec': 1.5}, 'pub': {}}}, passed
+Traceback (most recent call last):
+  File "/home/ldms-test/var/main/ldms-test/ldmsd_stream_status_test", line 353, in <module>
+    assert(rc == 0)
+           ^^^^^^^
+AssertionError
+2026-12-06 01:40:00,866 TADA INFO assertion 4, prdcr_stream_status to agg -- one producer: skipped
+2026-12-06 01:40:00,866 TADA INFO assertion 5, stream_status -- mulitple streams: skipped
+2026-12-06 01:40:00,866 TADA INFO assertion 6, prdcr_stream_status to agg -- two producers: skipped
+2026-12-06 01:40:00,866 TADA INFO assertion 7, stream_status to agg after one producer republished stream: skipped
+2026-12-06 01:40:00,866 TADA INFO assertion 8, stream_status to agg after two producers republished stream: skipped
+2026-12-06 01:40:00,867 TADA INFO test ldmsd_stream_status ended
+575201 exited
