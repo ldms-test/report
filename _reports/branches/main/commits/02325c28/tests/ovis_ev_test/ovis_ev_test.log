@@ -1,0 +1,22 @@
+Sun Dec  6 02:23:58 AM CST 2026 DEBUG TARGET_PID: 964575
+Sun Dec  6 02:23:58 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/02325c28//tests/ovis_ev_test/ovis_ev_test.log
+T_END: 1796546338
+2026-12-06 02:23:59,152 __main__ INFO -- Create the cluster -- 
+2026-12-06 02:24:11,819 TADA INFO starting test `ovis_ev_test`
+2026-12-06 02:24:11,819 TADA INFO   test-id: 4af81cdacbe5000f1f036571d13065a440f1e31d5c7cdaa128582d95af1d443b
+2026-12-06 02:24:11,819 TADA INFO   test-suite: test_ovis_ev
+2026-12-06 02:24:11,819 TADA INFO   test-name: ovis_ev_test
+2026-12-06 02:24:11,819 TADA INFO   test-user: ldms-test
+2026-12-06 02:24:11,819 TADA INFO   commit-id: 02325c28d17f99c2518ae90e367095331f8d7ef7
+2026-12-06 02:24:11,820 TADA INFO assertion 1, Test posting an event without timeout: ovis_ev delivered the expected event., passed
+2026-12-06 02:24:11,820 TADA INFO assertion 2, Test posting an event with a current timeout: ovis_ev delivered the expected event., passed
+2026-12-06 02:24:11,820 TADA INFO assertion 3, Test posting an event with a future timeout: ovis_ev delivered the expected event., passed
+2026-12-06 02:24:11,820 TADA INFO assertion 4, Test reposting a posted event: ev_post returned EBUSY when posted an already posted event, passed
+2026-12-06 02:24:11,820 TADA INFO assertion 5, Test canceling a posted event: ovis_ev delivered the expected event., passed
+2026-12-06 02:24:11,820 TADA INFO assertion 6, Test rescheduling a posted event: ovis_ev delivered the expected event., passed
+2026-12-06 02:24:11,821 TADA INFO assertion 7, Test event deliver order: The event delivery order was correct., passed
+2026-12-06 02:24:11,821 TADA INFO assertion 8, Test flushing events: Expected status (1) == delivered status (1), passed
+2026-12-06 02:24:11,821 TADA INFO assertion 9, Test posting event on a flushed worker: Expected status (0) == delivered status (0), passed
+2026-12-06 02:24:11,821 TADA INFO assertion 10, Test the case that multiple threads post the same event: ev_post returned the expected return code., passed
+2026-12-06 02:24:11,821 TADA INFO test ovis_ev_test ended
+964575 exited
