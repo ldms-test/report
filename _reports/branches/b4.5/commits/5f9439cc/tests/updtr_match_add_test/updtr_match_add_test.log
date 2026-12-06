@@ -1,0 +1,21 @@
+Sun Dec  6 02:01:12 AM CST 2026 DEBUG TARGET_PID: 807072
+Sun Dec  6 02:01:12 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/5f9439cc//tests/updtr_match_add_test/updtr_match_add_test.log
+T_END: 1796544972
+2026-12-06 02:01:13,605 __main__ INFO -- Get or create the cluster --
+2026-12-06 02:01:13,605 TADA INFO starting test `updtr_add test`
+2026-12-06 02:01:13,605 TADA INFO   test-id: 88e8e57648a5309bde1ba5a633415923bb2e8b72fe6cb467ea7c23f2ec8318be
+2026-12-06 02:01:13,605 TADA INFO   test-suite: LDMSD
+2026-12-06 02:01:13,605 TADA INFO   test-name: updtr_add test
+2026-12-06 02:01:13,605 TADA INFO   test-user: ldms-test
+2026-12-06 02:01:13,605 TADA INFO   commit-id: 5f9439ccd424e0602c737d3c351f6445cbab9805
+2026-12-06 02:01:25,414 __main__ INFO -- Start daemons --
+2026-12-06 02:01:48,170 __main__ INFO Waiting ... for all LDMSDs to start
+2026-12-06 02:01:48,301 __main__ INFO All LDMSDs are up.
+2026-12-06 02:01:48,451 TADA INFO assertion 1, updtr_match_add with an invalid regex: report(rc = 22) == expect(rc = 22), passed
+2026-12-06 02:01:48,601 TADA INFO assertion 2, updtr_match_add with an invalid match: report(rc = 22) == expect(rc = 22), passed
+2026-12-06 02:01:48,746 TADA INFO assertion 3, updtr_match_add of a non-existing updater: report(rc = 2) == expect(rc = 2), passed
+2026-12-06 02:01:48,895 TADA INFO assertion 4, A success updtr_match_add: report(rc = 0) == expect(rc = 0), passed
+2026-12-06 02:01:49,052 TADA INFO assertion 5, updtr_match_add of a running updater: report(rc = 16) == expect(rc = 16), passed
+2026-12-06 02:01:49,052 __main__ INFO --- done ---
+2026-12-06 02:01:49,054 TADA INFO test updtr_add test ended
+807072 exited
