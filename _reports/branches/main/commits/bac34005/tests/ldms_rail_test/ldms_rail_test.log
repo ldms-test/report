@@ -1,0 +1,59 @@
+Mon Dec  7 02:09:00 AM CST 2026 DEBUG TARGET_PID: 392127
+Mon Dec  7 02:09:00 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/bac34005//tests/ldms_rail_test/ldms_rail_test.log
+T_END: 1796631840
+2026-12-07 02:09:01,420 TADA INFO starting test `ldms_rail_test`
+2026-12-07 02:09:01,420 TADA INFO   test-id: cb1efb59afe15973faa6ade2ebabbdda6b5c8381fc194fda8352f08a0ae899bf
+2026-12-07 02:09:01,420 TADA INFO   test-suite: LDMSD
+2026-12-07 02:09:01,420 TADA INFO   test-name: ldms_rail_test
+2026-12-07 02:09:01,420 TADA INFO   test-user: ldms-test
+2026-12-07 02:09:01,420 TADA INFO   commit-id: bac340054e3f776d13d41146faefc1e0c8b1f8d6
+2026-12-07 02:09:01,420 __main__ INFO -- Get or create the cluster --
+2026-12-07 02:09:13,203 __main__ INFO -- Start daemons --
+2026-12-07 02:09:15,366 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-07 02:09:17,366 __main__ INFO start ldms_rail_server.py and ldms_rail_client.py interactive sessions
+2026-12-07 02:09:19,570 TADA INFO assertion 1, Start interactive LDMS server: OK, passed
+2026-12-07 02:09:21,773 TADA INFO assertion 2, Start interactive LDMS client: OK, passed
+2026-12-07 02:09:22,974 TADA INFO assertion 3, Client rail has 8 endpoints on 8 thread pools: OK, passed
+2026-12-07 02:09:24,175 TADA INFO assertion 4, Server rail has 8 endpoints on 8 thread pools: OK, passed
+2026-12-07 02:09:25,376 TADA INFO assertion 5, Sets on client are processed by different threads: OK, passed
+2026-12-07 02:09:26,577 TADA INFO assertion 6, Verify sets on the client: OK, passed
+2026-12-07 02:09:28,781 TADA INFO assertion 7, Start interactive LDMS client2: OK, passed
+2026-12-07 02:09:29,982 TADA INFO assertion 8, Client2 rail has 8 endpoints on 4 thread pools: OK, passed
+2026-12-07 02:09:32,187 TADA INFO assertion 9, Client3 (wrong auth) cannot connect: OK, passed
+2026-12-07 02:09:34,390 TADA INFO assertion 10, Start interactive client4 (for push mode): OK, passed
+2026-12-07 02:09:34,390 __main__ INFO waiting push ...
+2026-12-07 02:09:34,791 __main__ INFO server: sampling new data (2)
+2026-12-07 02:09:36,192 __main__ INFO client4: set pushes received
+2026-12-07 02:09:36,192 __main__ INFO client4: verifying data in sets
+2026-12-07 02:09:37,393 __main__ INFO client4: verifying threads-sets-endpoints spread
+2026-12-07 02:09:40,995 TADA INFO assertion 11, Client4 got push callback from the corresponding thread: OK, passed
+2026-12-07 02:09:43,198 TADA INFO assertion 12, Client5 started (for clean-up path test): OK, passed
+2026-12-07 02:09:43,198 __main__ INFO xprt close by client1
+2026-12-07 02:09:48,801 TADA INFO assertion 13, Active-side close: client1 clean up: OK, passed
+2026-12-07 02:09:50,002 TADA INFO assertion 14, Active-side close: server-side clean up: OK, passed
+2026-12-07 02:09:56,805 TADA INFO assertion 15, Passive-side close: client2 clean up: OK, passed
+2026-12-07 02:09:56,806 TADA INFO assertion 16, Passive-side close: server-side clean up: OK, passed
+2026-12-07 02:10:00,007 TADA INFO assertion 17, Active-side term: server-side clean up: OK, passed
+2026-12-07 02:10:02,409 TADA INFO assertion 18, Passive-side term: client5 clean up: OK, passed
+2026-12-07 02:10:11,629 TADA INFO assertion 37, Passive endpoint recv_quota override: verified on both cli and srv, passed
+2026-12-07 02:10:14,031 TADA INFO assertion 38, Passive endpoint recv_rate_limit override: verified on both cli and srv, passed
+2026-12-07 02:10:17,634 TADA INFO assertion 19, server -> client overspending send: error message verified, passed
+2026-12-07 02:10:21,236 TADA INFO assertion 20, client -> server overspending send: error message verified, passed
+2026-12-07 02:10:22,437 TADA INFO assertion 21, verify send quota on the server: OK, passed
+2026-12-07 02:10:23,638 TADA INFO assertion 22, verify send quota on the client: OK, passed
+2026-12-07 02:10:26,940 TADA INFO assertion 23, server unblock, verify recv data: recv data verified, passed
+2026-12-07 02:10:30,243 TADA INFO assertion 24, client unblock, verify recv data: recv data verified, passed
+2026-12-07 02:10:31,444 TADA INFO assertion 25, verify send quota on the server: OK, passed
+2026-12-07 02:10:32,645 TADA INFO assertion 26, verify send quota on the client: OK, passed
+2026-12-07 02:10:33,846 TADA INFO assertion 27, server -> client send after get quota back: OK, passed
+2026-12-07 02:10:35,047 TADA INFO assertion 28, client -> server send after get quota back: OK, passed
+2026-12-07 02:10:36,248 TADA INFO assertion 29, verify send quota on the server: OK, passed
+2026-12-07 02:10:37,449 TADA INFO assertion 30, verify send quota on the client: OK, passed
+2026-12-07 02:10:38,650 TADA INFO assertion 31, server unblock, verify recv data: OK, passed
+2026-12-07 02:10:39,851 TADA INFO assertion 32, client unblock, verify recv data: OK, passed
+2026-12-07 02:10:41,052 TADA INFO assertion 33, verify send quota on the server: OK, passed
+2026-12-07 02:10:42,253 TADA INFO assertion 34, verify send quota on the client: OK, passed
+2026-12-07 02:10:43,454 TADA INFO assertion 35, verify send-quota deposits on the server: expected [16, 32, 32], got [16, 32, 32], passed
+2026-12-07 02:10:44,655 TADA INFO assertion 36, verify send-quota deposits on the client: expected [16, 32, 32], got [16, 32, 32], passed
+2026-12-07 02:10:44,656 TADA INFO test ldms_rail_test ended
+392127 exited
