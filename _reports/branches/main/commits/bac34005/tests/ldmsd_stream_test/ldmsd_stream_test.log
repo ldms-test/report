@@ -1,0 +1,55 @@
+Mon Dec  7 01:39:44 AM CST 2026 DEBUG TARGET_PID: 249327
+Mon Dec  7 01:39:44 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/bac34005//tests/ldmsd_stream_test/ldmsd_stream_test.log
+T_END: 1796630084
+/home/ldms-test/var/main/ldms-test/ldmsd_stream_test:220: SyntaxWarning: invalid escape sequence '\<'
+  grep ':\<{port:04x}\>' /proc/net/tcp
+2026-12-07 01:39:45,037 TADA INFO starting test `ldmsd_stream_test`
+2026-12-07 01:39:45,037 TADA INFO   test-id: 033f7764ace10a184e671e6b05e60ab2f8f29852ddd35514cb37f22a47722d2e
+2026-12-07 01:39:45,037 TADA INFO   test-suite: LDMSD
+2026-12-07 01:39:45,037 TADA INFO   test-name: ldmsd_stream_test
+2026-12-07 01:39:45,037 TADA INFO   test-user: ldms-test
+2026-12-07 01:39:45,037 TADA INFO   commit-id: bac340054e3f776d13d41146faefc1e0c8b1f8d6
+2026-12-07 01:39:59,567 __main__ INFO waiting for libraries to be available across all containers...
+2026-12-07 01:39:59,921 __main__ INFO _lib_avail: True
+2026-12-07 01:41:20,140 __main__ INFO test ldmsd_stream_subscribe with large json streams
+2026-12-07 01:41:26,191 __main__ INFO --- Sending stream to ldmsd_stream_subscriber
+2026-12-07 01:41:32,311 __main__ INFO --- Verifying the received streams
+2026-12-07 01:41:34,377 TADA INFO assertion 1, ldmsd_stream_subscribe receives large json streams: Verify all streams were received correctly, passed
+2026-12-07 01:41:34,888 __main__ INFO test LDMSD with large json streams
+2026-12-07 01:41:40,546 __main__ INFO --- Sending stream to samplerd
+2026-12-07 01:41:51,808 __main__ INFO --- Verifying the streams received by samplerd
+2026-12-07 01:41:54,187 TADA INFO assertion 2, samplerd receives large json streams: Verify all streams were received correctly, passed
+2026-12-07 01:41:54,187 __main__ INFO --- Verifying the streams received by samplerd
+2026-12-07 01:41:56,578 TADA INFO assertion 3, agg receives large json streams: Verify all streams were received correctly, passed
+2026-12-07 01:42:05,240 __main__ INFO test ldmsd_stream_subscribe with small json streams
+2026-12-07 01:42:11,297 __main__ INFO --- Sending stream to ldmsd_stream_subscriber
+2026-12-07 01:43:04,399 __main__ INFO --- Verifying the received streams
+2026-12-07 01:43:05,402 TADA INFO assertion 4, ldmsd_stream_subscribe receives small json streams: Verify all streams were received correctly, passed
+2026-12-07 01:43:05,793 __main__ INFO test LDMSD with small json streams
+2026-12-07 01:43:11,455 __main__ INFO --- Sending stream to samplerd
+2026-12-07 01:44:11,454 __main__ INFO --- Verifying the streams received by samplerd
+2026-12-07 01:44:12,973 TADA INFO assertion 5, samplerd receives small json streams: Verify all streams were received correctly, passed
+2026-12-07 01:44:12,973 __main__ INFO --- Verifying the streams received by samplerd
+2026-12-07 01:44:14,491 TADA INFO assertion 6, agg receives small json streams: Verify all streams were received correctly, passed
+2026-12-07 01:44:28,015 __main__ INFO test ldmsd_stream_subscribe with large string streams
+2026-12-07 01:44:34,064 __main__ INFO --- Sending stream to ldmsd_stream_subscriber
+2026-12-07 01:44:39,661 __main__ INFO --- Verifying the received streams
+2026-12-07 01:44:41,728 TADA INFO assertion 7, ldmsd_stream_subscribe receives large string streams: Verify all streams were received correctly, passed
+2026-12-07 01:44:42,298 __main__ INFO test LDMSD with large string streams
+2026-12-07 01:44:47,949 __main__ INFO --- Sending stream to samplerd
+2026-12-07 01:44:59,187 __main__ INFO --- Verifying the streams received by samplerd
+2026-12-07 01:45:01,056 TADA INFO assertion 8, samplerd receives large string streams: Verify all streams were received correctly, passed
+2026-12-07 01:45:01,056 __main__ INFO --- Verifying the streams received by samplerd
+2026-12-07 01:45:02,917 TADA INFO assertion 9, agg receives large string streams: Verify all streams were received correctly, passed
+2026-12-07 01:45:12,086 __main__ INFO test ldmsd_stream_subscribe with small string streams
+2026-12-07 01:45:18,139 __main__ INFO --- Sending stream to ldmsd_stream_subscriber
+2026-12-07 01:46:11,030 __main__ INFO --- Verifying the received streams
+2026-12-07 01:46:11,885 TADA INFO assertion 10, ldmsd_stream_subscribe receives small string streams: Verify all streams were received correctly, passed
+2026-12-07 01:46:12,228 __main__ INFO test LDMSD with small string streams
+2026-12-07 01:46:17,889 __main__ INFO --- Sending stream to samplerd
+2026-12-07 01:47:17,215 __main__ INFO --- Verifying the streams received by samplerd
+2026-12-07 01:47:18,146 TADA INFO assertion 11, samplerd receives small string streams: Verify all streams were received correctly, passed
+2026-12-07 01:47:18,146 __main__ INFO --- Verifying the streams received by samplerd
+2026-12-07 01:47:19,177 TADA INFO assertion 12, agg receives small string streams: Verify all streams were received correctly, passed
+2026-12-07 01:47:32,990 TADA INFO test ldmsd_stream_test ended
+249327 exited
