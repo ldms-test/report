@@ -1,0 +1,26 @@
+Mon Dec  7 02:43:20 AM CST 2026 DEBUG TARGET_PID: 544142
+Mon Dec  7 02:43:20 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/bac34005//tests/store_list_record_test/store_list_record_test.log
+T_END: 1796633900
+2026-12-07 02:43:21,497 __main__ INFO -- Get or create the cluster --
+2026-12-07 02:43:21,498 TADA INFO starting test `store_sos_lists_test`
+2026-12-07 02:43:21,498 TADA INFO   test-id: cc1a817541fa611b9f4758faa78c7ab75a32858992b15a91a4dd162ed2a9996b
+2026-12-07 02:43:21,498 TADA INFO   test-suite: LDMSD
+2026-12-07 02:43:21,498 TADA INFO   test-name: store_sos_lists_test
+2026-12-07 02:43:21,498 TADA INFO   test-user: ldms-test
+2026-12-07 02:43:21,498 TADA INFO   commit-id: bac340054e3f776d13d41146faefc1e0c8b1f8d6
+2026-12-07 02:43:33,294 __main__ INFO Waiting ... for all LDMSDs to start
+2026-12-07 02:43:57,043 __main__ INFO All sampler daemons are up.
+2026-12-07 02:43:57,098 TADA INFO assertion 1, aggregator with store_sos has started properly.: agg_sos.check_ldmsd(), passed
+2026-12-07 02:43:57,144 TADA INFO assertion 2, aggregator with store_csv has started properly.: agg_csv.check_ldmsd(), passed
+2026-12-07 02:43:58,284 TADA INFO assertion 3, store_sos is storing data.: file_exists(a) for a in supported_schema, passed
+2026-12-07 02:43:58,534 TADA INFO assertion 4, store_sos stores data correctly.: verify_data(db) for db in all_db, passed
+2026-12-07 02:44:06,061 TADA INFO assertion 5, store_sos stores data after restarted correctly.: verify_data(db) for db in all_db, passed
+2026-12-07 02:44:06,332 TADA INFO assertion 6, store_sos reports multiple list errror messages resulted by the config file.: store_sos reported the multiple list error messages., passed
+2026-12-07 02:44:09,411 TADA INFO assertion 7, store_sos reports multiple list errror messages resulted by ldmsd_controller.: store_sos reported the multiple list error messages., passed
+2026-12-07 02:44:09,555 TADA INFO assertion 8, store_csv is storing data.: file_exists(a) for a in supported_schema, passed
+2026-12-07 02:44:15,338 TADA INFO assertion 9, store_csv stores data correctly.: verify_data(db) for db in all_db, passed
+2026-12-07 02:44:23,816 TADA INFO assertion 10, store_csv stores data after restarted correctly.: verify_data(db) for db in all_db, passed
+2026-12-07 02:44:24,105 TADA INFO assertion 11, store_csv reports multiple list errror messages resulted by the config file.: store_csv reported the multiple list error messages., passed
+2026-12-07 02:44:27,262 TADA INFO assertion 12, store_csv reports multiple list errror messages resulted by ldmsd_controller.: store_csv reported the multiple list error messages., passed
+2026-12-07 02:44:27,264 TADA INFO test store_sos_lists_test ended
+544142 exited
