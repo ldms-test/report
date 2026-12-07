@@ -1,0 +1,27 @@
+Mon Dec  7 02:50:15 AM CST 2026 DEBUG TARGET_PID: 583275
+Mon Dec  7 02:50:15 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/bac34005//tests/updtr_start_test/updtr_start_test.log
+T_END: 1796634315
+2026-12-07 02:50:16,758 __main__ INFO -- Get or create the cluster --
+2026-12-07 02:50:16,759 TADA INFO starting test `updtr_add test`
+2026-12-07 02:50:16,759 TADA INFO   test-id: 5e5e7c8aa8258345149f06e4171d5ee72ef981b59430d286eafa7b8f7584fd3d
+2026-12-07 02:50:16,759 TADA INFO   test-suite: LDMSD
+2026-12-07 02:50:16,759 TADA INFO   test-name: updtr_add test
+2026-12-07 02:50:16,759 TADA INFO   test-user: ldms-test
+2026-12-07 02:50:16,759 TADA INFO   commit-id: bac340054e3f776d13d41146faefc1e0c8b1f8d6
+2026-12-07 02:50:28,714 __main__ INFO -- Start daemons --
+2026-12-07 02:50:51,477 __main__ INFO Waiting ... for all LDMSDs to start
+2026-12-07 02:50:51,617 __main__ INFO All LDMSDs are up.
+2026-12-07 02:50:51,772 TADA INFO assertion 1, updtr_start with a negative interval: report(rc = 22) == expect(rc = 22), passed
+2026-12-07 02:50:51,920 TADA INFO assertion 2, updtr_start with an alphabet interval: report(rc = 22) == expect(rc = 22), passed
+2026-12-07 02:50:52,072 TADA INFO assertion 3, updtr_start with a negative offset: report(rc = 0) == expect(rc = 0), passed
+2026-12-07 02:50:52,222 TADA INFO assertion 4, updtr_start with an alphabet offset: report(rc = 22) == expect(rc = 22), passed
+2026-12-07 02:50:52,373 TADA INFO assertion 5, updtr_start without an offset larger than interval: report(rc = 22) == expect(rc = 22), passed
+2026-12-07 02:50:52,669 TADA INFO assertion 6, updtr_start that changes offset to no offset: report(rc = 0, status = [{'name': 'offset2none', 'interval': '1000000', 'offset': '0', 'sync': 'false', 'mode': 'Pull', 'auto': 'false', 'state': 'RUNNING', 'producers': []}]) == expect(rc = 0, status = [{'name': 'offset2none', 'interval': '1000000', 'offset': '0', 'sync': 'false', 'mode': 'Pull', 'auto': 'false', 'state': 'RUNNING', 'producers': []}], passed
+2026-12-07 02:50:52,811 TADA INFO assertion 7, updtr_start of a non-existing updater: report(rc = 2) == expect(rc = 2), passed
+2026-12-07 02:50:53,102 TADA INFO assertion 8, updtr_start with a valid interval: report(rc = 0, status = [{'name': 'valid_int', 'interval': '2000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'RUNNING', 'producers': []}]) == expect(rc = 0, status = [{'name': 'valid_int', 'interval': '2000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'RUNNING', 'producers': []}], passed
+2026-12-07 02:50:53,398 TADA INFO assertion 9, updtr_start with a valid offset: report(rc = 0, status = [{'name': 'valid_offset', 'interval': '1000000', 'offset': '200000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'RUNNING', 'producers': []}]) == expect(rc = 0, status = [{'name': 'valid_offset', 'interval': '1000000', 'offset': '200000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'RUNNING', 'producers': []}], passed
+2026-12-07 02:50:53,696 TADA INFO assertion 10, updtr_start without giving interval and offset: report(rc = 0, status = [{'name': 'all', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'RUNNING', 'producers': []}]) == expect(rc = 0, status = [{'name': 'all', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'RUNNING', 'producers': []}], passed
+2026-12-07 02:50:53,840 TADA INFO assertion 11, updtr_start a running updater: report(rc = 16) == expect(rc = 16), passed
+2026-12-07 02:50:53,840 __main__ INFO --- done ---
+2026-12-07 02:50:53,842 TADA INFO test updtr_add test ended
+583275 exited
