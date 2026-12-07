@@ -1,0 +1,20 @@
+Mon Dec  7 02:31:33 AM CST 2026 DEBUG TARGET_PID: 486526
+Mon Dec  7 02:31:33 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/bac34005//tests/set_array_hang_test/set_array_hang_test.log
+T_END: 1796633193
+2026-12-07 02:31:34,329 TADA INFO starting test `set_array_hang_test`
+2026-12-07 02:31:34,329 TADA INFO   test-id: fd2ae7a172398dbd2f219858707ddb4c424d8b673861e014cd5f0130c1588b3e
+2026-12-07 02:31:34,329 TADA INFO   test-suite: LDMSD
+2026-12-07 02:31:34,329 TADA INFO   test-name: set_array_hang_test
+2026-12-07 02:31:34,329 TADA INFO   test-user: ldms-test
+2026-12-07 02:31:34,329 TADA INFO   commit-id: bac340054e3f776d13d41146faefc1e0c8b1f8d6
+2026-12-07 02:31:34,330 __main__ INFO -- Get or create the cluster --
+2026-12-07 02:31:42,616 __main__ INFO -- Start processes --
+2026-12-07 02:31:42,616 __main__ INFO starting interactive set_array_samp.py
+2026-12-07 02:31:44,819 TADA INFO assertion 1, start set_array_samp.py: data verified, passed
+2026-12-07 02:31:47,023 TADA INFO assertion 2, start set_array_agg.py: data verified, passed
+2026-12-07 02:31:49,425 TADA INFO assertion 3, agg update before the 1st sample: data verified, passed
+2026-12-07 02:31:51,826 TADA INFO assertion 4, sampling 2 times then agg update: data verified, passed
+2026-12-07 02:31:53,027 TADA INFO assertion 5, agg update w/o new sampling: data verified, passed
+2026-12-07 02:31:55,429 TADA INFO assertion 6, sampling 5 times then agg update: data verified, passed
+2026-12-07 02:31:55,431 TADA INFO test set_array_hang_test ended
+486526 exited
