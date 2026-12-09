@@ -1,0 +1,36 @@
+Wed Dec  9 02:25:01 AM CST 2026 DEBUG TARGET_PID: 969615
+Wed Dec  9 02:25:01 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/d1bba6c0//tests/papi_sampler_test/papi_sampler_test.log
+T_END: 1796805601
+2026-12-09 02:25:03,210 TADA INFO starting test `papi_sampler_test`
+2026-12-09 02:25:03,210 TADA INFO   test-id: 7af6da81ffff21b1062351f044b547e69d7a75aa5b0bfd2725e0b848efc738c4
+2026-12-09 02:25:03,210 TADA INFO   test-suite: LDMSD
+2026-12-09 02:25:03,210 TADA INFO   test-name: papi_sampler_test
+2026-12-09 02:25:03,210 TADA INFO   test-user: ldms-test
+2026-12-09 02:25:03,210 TADA INFO   commit-id: d1bba6c0558909c5681cdcf7cbdbd79115915278
+2026-12-09 02:25:03,210 __main__ INFO -- Get or create the cluster --
+2026-12-09 02:25:13,309 __main__ INFO -- Start daemons --
+2026-12-09 02:25:27,298 TADA INFO assertion 0, ldmsd has started: verified, passed
+2026-12-09 02:25:27,399 TADA INFO assertion 1.1, Non-papi job is submitted: jobid(1) > 0, passed
+2026-12-09 02:25:32,452 TADA INFO assertion 1.2, Non-papi job is running before ldms_ls: STATE = RUNNING, passed
+2026-12-09 02:25:32,652 TADA INFO assertion 1.3, Non-papi job is running after ldms_ls: STATE = RUNNING, passed
+2026-12-09 02:25:32,652 TADA INFO assertion 1, Non-papi job does not create set: verified, passed
+2026-12-09 02:25:46,428 TADA INFO assertion 2, papi job creates set: PAPI set created, passed
+2026-12-09 02:25:46,428 TADA INFO assertion 2.2, Schema name is set accordingly: schema name == papi0, passed
+2026-12-09 02:25:46,428 TADA INFO assertion 2.1, Events in papi job set created according to config file: {'PAPI_TOT_INS'} == {'PAPI_TOT_INS'}, passed
+2026-12-09 02:25:46,428 TADA INFO assertion 2.3, PAPI set has correct job_id: 2 == 2, passed
+2026-12-09 02:25:46,519 TADA INFO assertion 2.4, PAPI set has correct task_pids: jobid/ranks/pids verified, passed
+2026-12-09 02:25:52,450 TADA INFO assertion 3, papi job creates set: PAPI set created, passed
+2026-12-09 02:25:52,450 TADA INFO assertion 3.2, Schema name is set accordingly: schema name == papi1, passed
+2026-12-09 02:25:52,450 TADA INFO assertion 3.1, Events in papi job set created according to config file: {'PAPI_BR_MSP', 'PAPI_TOT_INS'} == {'PAPI_BR_MSP', 'PAPI_TOT_INS'}, passed
+2026-12-09 02:25:52,450 TADA INFO assertion 3.3, PAPI set has correct job_id: 3 == 3, passed
+2026-12-09 02:25:52,541 TADA INFO assertion 3.4, PAPI set has correct task_pids: jobid/ranks/pids verified, passed
+2026-12-09 02:25:52,541 TADA INFO assertion 4, Multiple, concurrent jobs results in concurrent, multiple sets: LDMS sets ({'node-1/papi1/3.0', 'node-1/papi0/2.0', 'node-1/meminfo'}), passed
+2026-12-09 02:26:03,636 TADA INFO assertion 6, PAPI set persists within `job_expiry` after job exited: verified, passed
+2026-12-09 02:26:43,883 TADA INFO assertion 7, PAPI set is deleted after `2.2 x job_expiry` since job exited: node-1/meminfo deleted, passed
+2026-12-09 02:26:46,040 TADA INFO assertion 8, Missing config file attribute is logged: : sampler.papi_sampler.papi_sampler: papi_sampler[512]: papi_config object must contain either the 'file' or 'config' attribute., passed
+2026-12-09 02:26:51,239 TADA INFO assertion 9, Bad config file is logged: : sampler.papi_sampler.papi_sampler: configuration file syntax error., passed
+2026-12-09 02:26:51,241 __main__ INFO -- Finishing Test --
+2026-12-09 02:26:51,241 TADA INFO test papi_sampler_test ended
+2026-12-09 02:26:51,241 __main__ INFO -- Cleaning up files --
+2026-12-09 02:26:51,246 __main__ INFO -- Removing the virtual cluster --
+969615 exited
