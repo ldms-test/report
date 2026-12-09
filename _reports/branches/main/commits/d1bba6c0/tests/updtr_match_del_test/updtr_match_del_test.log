@@ -1,0 +1,23 @@
+Wed Dec  9 02:49:10 AM CST 2026 DEBUG TARGET_PID: 1159473
+Wed Dec  9 02:49:10 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/d1bba6c0//tests/updtr_match_del_test/updtr_match_del_test.log
+T_END: 1796807050
+2026-12-09 02:49:11,528 __main__ INFO -- Get or create the cluster --
+2026-12-09 02:49:11,528 TADA INFO starting test `updtr_add test`
+2026-12-09 02:49:11,528 TADA INFO   test-id: a67598eb148c5b9786e64de81ef5fc1e0b4fae498fe109b7afc17c8d36bd03f2
+2026-12-09 02:49:11,528 TADA INFO   test-suite: LDMSD
+2026-12-09 02:49:11,528 TADA INFO   test-name: updtr_add test
+2026-12-09 02:49:11,528 TADA INFO   test-user: ldms-test
+2026-12-09 02:49:11,528 TADA INFO   commit-id: d1bba6c0558909c5681cdcf7cbdbd79115915278
+2026-12-09 02:49:23,415 __main__ INFO -- Start daemons --
+2026-12-09 02:49:46,076 __main__ INFO Waiting ... for all LDMSDs to start
+2026-12-09 02:49:46,201 __main__ INFO All LDMSDs are up.
+2026-12-09 02:49:46,350 TADA INFO assertion 1, Send updtr_match_del with an invalid regex: report(rc = 2) == expect(rc = 22), passed
+2026-12-09 02:49:46,500 TADA INFO assertion 2, Send updtr_match_del to a non-existing updater: report(rc = 2) == expect(rc = 2), passed
+2026-12-09 02:49:46,650 TADA INFO assertion 3, Send updtr_match_del with a non-existing inst match: report(rc = 2) == expect(rc = 2), passed
+2026-12-09 02:49:46,805 TADA INFO assertion 4, Send updtr_match_del with a non-existing schema match: report(rc = 2) == expect(rc = 2), passed
+2026-12-09 02:49:46,956 TADA INFO assertion 5, Send updater_match_del with an invalid match type: report(rc = 22) == expect(rc = 22), passed
+2026-12-09 02:49:47,104 TADA INFO assertion 6, Send updater_match_del with a valid regex of the inst type: report(rc = 0) == expect(rc = 0), passed
+2026-12-09 02:49:47,253 TADA INFO assertion 7, Send updater_match_del with a valid regex of the schema type: report(rc = 0) == expect(rc = 0), passed
+2026-12-09 02:49:47,253 __main__ INFO --- done ---
+2026-12-09 02:49:47,256 TADA INFO test updtr_add test ended
+1159473 exited
