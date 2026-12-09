@@ -1,0 +1,23 @@
+Wed Dec  9 01:48:28 AM CST 2026 DEBUG TARGET_PID: 729439
+Wed Dec  9 01:48:28 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/d1bba6c0//tests/ldms_ipv6_test/ldms_ipv6_test.log
+T_END: 1796803408
+2026-12-09 01:48:29,121 TADA INFO starting test `ldms_ipv6_test`
+2026-12-09 01:48:29,121 TADA INFO   test-id: ce42bb018edbf6bb5c1b9163eb7bf52339172d61af794fb772de00e26e379b55
+2026-12-09 01:48:29,121 TADA INFO   test-suite: LDMSD
+2026-12-09 01:48:29,122 TADA INFO   test-name: ldms_ipv6_test
+2026-12-09 01:48:29,122 TADA INFO   test-user: ldms-test
+2026-12-09 01:48:29,122 TADA INFO   commit-id: d1bba6c0558909c5681cdcf7cbdbd79115915278
+2026-12-09 01:48:29,122 __main__ INFO -- Get or create the cluster --
+2026-12-09 01:48:41,168 __main__ INFO -- Start daemons --
+2026-12-09 01:49:04,885 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-09 01:49:06,885 root INFO starting python /tada-src/python/pypubsub.py on ldms-test-ldms_ipv6_test-d1bba6c-samp 
+2026-12-09 01:49:09,088 root INFO starting python /tada-src/python/pypubsub.py on ldms-test-ldms_ipv6_test-d1bba6c-agg-2 
+2026-12-09 01:49:13,379 TADA INFO assertion 1, ldms_ls to samp using IPv6: expecting ['fdf9:db0c:4963::5'], got ['fdf9:db0c:4963::5'], passed
+2026-12-09 01:49:13,466 TADA INFO assertion 2, ldms_ls to agg-2 using IPv6: expecting ['fdf9:db0c:4963::5'], got ['fdf9:db0c:4963::5'], passed
+2026-12-09 01:49:13,467 TADA INFO assertion 3, ldms_ls to agg-2 contains 'samp/meminfo': samp/meminfo found, passed
+2026-12-09 01:49:16,468 TADA INFO assertion 4, python msg publish using IPv6: verified, passed
+2026-12-09 01:49:19,470 TADA INFO assertion 5, python msg subscribe using IPv6: verified, passed
+2026-12-09 01:49:19,971 TADA INFO assertion 6, steam data contain IPv6 addressing: expecting fdf9:db0c:4963::5, got fdf9:db0c:4963::5, passed
+2026-12-09 01:49:20,154 TADA INFO assertion 7, msg stats reported IPv6 addresses: Expecting fdf9:db0c:4963::3, got fdf9:db0c:4963::3, passed
+2026-12-09 01:49:20,156 TADA INFO test ldms_ipv6_test ended
+729439 exited
