@@ -1,0 +1,29 @@
+Wed Dec  9 01:16:09 AM CST 2026 DEBUG TARGET_PID: 290110
+Wed Dec  9 01:16:09 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/c0b2ff2c//tests/agg_test/agg_test.log
+T_END: 1796801469
+2026-12-09 01:16:10,440 TADA INFO starting test `agg_test`
+2026-12-09 01:16:10,440 TADA INFO   test-id: 1814e47d573e14b1b9c4bb759c36c0b8c65664e6f7f81fef89eb7caff6d48025
+2026-12-09 01:16:10,440 TADA INFO   test-suite: LDMSD
+2026-12-09 01:16:10,440 TADA INFO   test-name: agg_test
+2026-12-09 01:16:10,440 TADA INFO   test-user: ldms-test
+2026-12-09 01:16:10,440 TADA INFO   commit-id: c0b2ff2c2c7e039c0c6fa7c29e4e6acfc0465407
+2026-12-09 01:16:10,440 __main__ INFO -- Get or create the cluster --
+2026-12-09 01:16:31,079 __main__ INFO -- Start daemons --
+2026-12-09 01:17:24,643 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-09 01:17:29,643 __main__ INFO -- ldms_ls to agg-2 --
+2026-12-09 01:17:29,737 TADA INFO assertion 1, ldms_ls agg-2: dir result verified, passed
+2026-12-09 01:17:30,112 TADA INFO assertion 2, meminfo data verification: data verified, passed
+2026-12-09 01:17:30,112 __main__ INFO -- Terminating ldmsd on node-1 --
+2026-12-09 01:17:32,290 TADA INFO assertion 3, node-1 ldmsd terminated, sets removed from agg-11: list({'node-3/meminfo'}) == expect({'node-3/meminfo'}), passed
+2026-12-09 01:17:32,420 TADA INFO assertion 4, node-1 ldmsd terminated, sets removed from agg-2: list({'node-4/meminfo', 'node-2/meminfo', 'node-3/meminfo'}) == expect({'node-4/meminfo', 'node-2/meminfo', 'node-3/meminfo'}), passed
+2026-12-09 01:17:32,420 __main__ INFO -- Resurrecting ldmsd on node-1 --
+2026-12-09 01:17:44,790 TADA INFO assertion 5, node-1 ldmsd revived, sets added to agg-11: list({'node-1/meminfo', 'node-3/meminfo'}) == expect({'node-1/meminfo', 'node-3/meminfo'}), passed
+2026-12-09 01:17:44,879 TADA INFO assertion 6, node-1 ldmsd revived, sets added to agg-2: list({'node-4/meminfo', 'node-2/meminfo', 'node-3/meminfo', 'node-1/meminfo'}) == expect({'node-1/meminfo', 'node-2/meminfo', 'node-3/meminfo', 'node-4/meminfo'}), passed
+2026-12-09 01:17:44,879 __main__ INFO -- Terminating ldmsd on agg-11 --
+2026-12-09 01:17:47,061 TADA INFO assertion 7, agg-11 ldmsd terminated, sets removed from agg-2: list({'node-4/meminfo', 'node-2/meminfo'}) == expect({'node-4/meminfo', 'node-2/meminfo'}), passed
+2026-12-09 01:17:47,154 TADA INFO assertion 8, agg-11 ldmsd terminated, node-1 ldmsd is still running: list({'node-1/meminfo'}) == expect({'node-1/meminfo'}), passed
+2026-12-09 01:17:47,242 TADA INFO assertion 9, agg-11 ldmsd terminated, node-3 ldmsd is still running: list({'node-3/meminfo'}) == expect({'node-3/meminfo'}), passed
+2026-12-09 01:17:47,242 __main__ INFO -- Resurrecting ldmsd on agg-11 --
+2026-12-09 01:17:54,564 TADA INFO assertion 10, agg-11 ldmsd revived, sets added to agg-2: list({'node-4/meminfo', 'node-2/meminfo', 'node-3/meminfo', 'node-1/meminfo'}) == expect({'node-1/meminfo', 'node-2/meminfo', 'node-3/meminfo', 'node-4/meminfo'}), passed
+2026-12-09 01:17:54,565 TADA INFO test agg_test ended
+290110 exited
