@@ -1,0 +1,19 @@
+Sat Dec 12 02:51:19 AM CST 2026 DEBUG TARGET_PID: 592190
+Sat Dec 12 02:51:19 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/76d26655//tests/updtr_stop_test/updtr_stop_test.log
+T_END: 1797066379
+2026-12-12 02:51:20,177 __main__ INFO -- Get or create the cluster --
+2026-12-12 02:51:20,177 TADA INFO starting test `updtr_add test`
+2026-12-12 02:51:20,177 TADA INFO   test-id: cb53ed9d09b7c0a17b1d651e4bf085ae4737f4e8f732170bc35c68af9a667186
+2026-12-12 02:51:20,177 TADA INFO   test-suite: LDMSD
+2026-12-12 02:51:20,177 TADA INFO   test-name: updtr_add test
+2026-12-12 02:51:20,177 TADA INFO   test-user: ldms-test
+2026-12-12 02:51:20,177 TADA INFO   commit-id: 76d26655f3388cba0aef891c9102d72fce563d81
+2026-12-12 02:51:32,079 __main__ INFO -- Start daemons --
+2026-12-12 02:51:54,906 __main__ INFO Waiting ... for all LDMSDs to start
+2026-12-12 02:51:55,033 __main__ INFO All LDMSDs are up.
+2026-12-12 02:51:55,181 TADA INFO assertion 1, Send updtr_stop for a non-existing updater: report(rc = 2) == expect(rc = 2), passed
+2026-12-12 02:51:55,469 TADA INFO assertion 2, Send updtr_stop to a running updater: report(rc = 0, status = [{'name': 'running', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': [{'name': 'sampler-1', 'host': 'sampler-1', 'port': 10000, 'transport': 'sock', 'state': 'CONNECTED'}, {'name': 'sampler-2', 'host': 'sampler-2', 'port': 10000, 'transport': 'sock', 'state': 'CONNECTED'}]}]) == expect(rc = 0, status = [{'name': 'running', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': [{'name': 'sampler-1', 'host': 'sampler-1', 'port': 10000, 'transport': 'sock', 'state': 'CONNECTED'}, {'name': 'sampler-2', 'host': 'sampler-2', 'port': 10000, 'transport': 'sock', 'state': 'CONNECTED'}]}], passed
+2026-12-12 02:51:55,613 TADA INFO assertion 3, Send updtr_stop to a stopped updater: report(rc = 0) == expect(rc = 0), passed
+2026-12-12 02:51:55,613 __main__ INFO --- done ---
+2026-12-12 02:51:55,615 TADA INFO test updtr_add test ended
+592190 exited
