@@ -1,0 +1,27 @@
+Sat Dec 12 02:44:11 AM CST 2026 DEBUG TARGET_PID: 551036
+Sat Dec 12 02:44:11 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/76d26655//tests/syspapi_test/syspapi_test.log
+T_END: 1797065951
+2026-12-12 02:44:12,002 TADA INFO starting test `syspapi_test`
+2026-12-12 02:44:12,002 TADA INFO   test-id: 4737fed7678cb5564e67044bd2ece46d92ffcba50b3eef529725c14e17890e25
+2026-12-12 02:44:12,002 TADA INFO   test-suite: LDMSD
+2026-12-12 02:44:12,002 TADA INFO   test-name: syspapi_test
+2026-12-12 02:44:12,002 TADA INFO   test-user: ldms-test
+2026-12-12 02:44:12,002 TADA INFO   commit-id: 76d26655f3388cba0aef891c9102d72fce563d81
+2026-12-12 02:44:12,002 __main__ INFO -- Get or create the cluster --
+2026-12-12 02:44:27,387 __main__ INFO -- Write syspapi JSON config files --
+2026-12-12 02:44:27,387 __main__ INFO    - db/syspapi-1.json
+2026-12-12 02:44:27,390 __main__ INFO    - db/syspapi-bad.json
+2026-12-12 02:44:27,394 __main__ INFO -- Start daemons --
+2026-12-12 02:44:54,719 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-12 02:44:59,719 __main__ INFO -- Verifying --
+2026-12-12 02:44:59,893 TADA INFO assertion 1, verify set creation by cfg_file: set existed (with correct instance name), passed
+2026-12-12 02:44:59,893 TADA INFO assertion 2, verify schema name by cfg_file: verify schema name, passed
+2026-12-12 02:44:59,935 TADA INFO assertion 3, verify metrics (events) by cfg_file: verify events (metrics), passed
+2026-12-12 02:45:02,111 TADA INFO assertion 4, verify increment counters: verify increment of supported counters, passed
+2026-12-12 02:45:02,160 TADA INFO assertion 5, verify cfg_file syntax error report: verify JSON parse error, passed
+2026-12-12 02:45:02,208 TADA INFO assertion 6, verify cfg_file unsupported events report: verify unsupported event report, passed
+2026-12-12 02:45:11,009 TADA INFO assertion 7, verify cfg_file for many events: each event has either 'sucees' or 'failed' report, passed
+2026-12-12 02:45:11,009 __main__ INFO  events succeeded: 0
+2026-12-12 02:45:11,009 __main__ INFO  events failed: 191
+2026-12-12 02:45:11,011 TADA INFO test syspapi_test ended
+551036 exited
