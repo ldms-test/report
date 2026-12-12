@@ -1,0 +1,20 @@
+Sat Dec 12 02:46:05 AM CST 2026 DEBUG TARGET_PID: 563879
+Sat Dec 12 02:46:05 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/76d26655//tests/updtr_del_test/updtr_del_test.log
+T_END: 1797066065
+2026-12-12 02:46:06,243 __main__ INFO -- Get or create the cluster --
+2026-12-12 02:46:06,243 TADA INFO starting test `updtr_add test`
+2026-12-12 02:46:06,243 TADA INFO   test-id: 00fe4da534108860ef41e0f082199181cbef13d6843fae7f88823100389b5cd3
+2026-12-12 02:46:06,243 TADA INFO   test-suite: LDMSD
+2026-12-12 02:46:06,243 TADA INFO   test-name: updtr_add test
+2026-12-12 02:46:06,243 TADA INFO   test-user: ldms-test
+2026-12-12 02:46:06,243 TADA INFO   commit-id: 76d26655f3388cba0aef891c9102d72fce563d81
+2026-12-12 02:46:18,014 __main__ INFO -- Start daemons --
+2026-12-12 02:46:40,822 __main__ INFO Waiting ... for all LDMSDs to start
+2026-12-12 02:46:40,955 __main__ INFO All LDMSDs are up.
+2026-12-12 02:46:41,104 TADA INFO assertion 1, updtr_del a non-existing updater: report(rc = 2) == expect(rc = 2), passed
+2026-12-12 02:46:41,245 TADA INFO assertion 2, updtr_del a running updater: report(rc = 16) == expect(rc = 16), passed
+2026-12-12 02:46:41,394 TADA INFO assertion 3, updtr_del a stopped updater: report(rc = 0) == expect(rc = 0), passed
+2026-12-12 02:46:41,541 TADA INFO assertion 4, updtr_del a just-added updater: report(rc = 0) == expect(rc = 0), passed
+2026-12-12 02:46:41,541 __main__ INFO --- done ---
+2026-12-12 02:46:41,542 TADA INFO test updtr_add test ended
+563879 exited
