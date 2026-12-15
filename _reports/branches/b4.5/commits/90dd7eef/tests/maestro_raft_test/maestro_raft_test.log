@@ -1,0 +1,25 @@
+Tue Dec 15 01:55:48 AM CST 2026 DEBUG TARGET_PID: 782855
+Tue Dec 15 01:55:48 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/90dd7eef//tests/maestro_raft_test/maestro_raft_test.log
+T_END: 1797322248
+2026-12-15 01:55:49,062 TADA INFO starting test `maestro_raft_test`
+2026-12-15 01:55:49,062 TADA INFO   test-id: 81b4fa9a881539ec79e518ed5716722a26abd92ee506bed0d10b1ee55bc219a2
+2026-12-15 01:55:49,062 TADA INFO   test-suite: LDMSD
+2026-12-15 01:55:49,062 TADA INFO   test-name: maestro_raft_test
+2026-12-15 01:55:49,062 TADA INFO   test-user: ldms-test
+2026-12-15 01:55:49,062 TADA INFO   commit-id: 90dd7eef60d859b7ea5722d8dab6742400d2daa8
+2026-12-15 01:55:59,694 __main__ INFO -- Get or create cluster --
+2026-12-15 01:56:34,117 __main__ INFO -- Start daemons --
+2026-12-15 01:58:03,241 __main__ INFO -- making known hosts (ssh) --
+2026-12-15 01:58:06,492 __main__ INFO ... make sure ldmsd's are up
+2026-12-15 01:58:13,689 __main__ INFO Wait a bit for all maestro daemons to sync...
+2026-12-15 01:58:23,961 TADA INFO assertion 1, Statuses of maestros, 1 leader + 2 followers: [('FOLLOWER', 2), ('LEADER', 1)], passed
+2026-12-15 01:58:35,685 TADA INFO assertion 2, All ldmsds are up and configured: sets verified, passed
+2026-12-15 01:58:36,372 TADA INFO assertion 3, Data are being stored: data check, passed
+2026-12-15 01:58:40,770 TADA INFO assertion 4, New leader elected: checked, passed
+2026-12-15 01:58:47,940 __main__ INFO Wait a bit for agg4 reconfiguration ...
+2026-12-15 01:59:49,656 TADA INFO assertion 5, Restarted ldmsd is configured: sets verified, passed
+2026-12-15 01:59:50,385 TADA INFO assertion 6, New data are presented in the store: data check, passed
+2026-12-15 02:00:00,823 TADA INFO assertion 7, The restarted maestro becomes a follower: checked, passed
+---Wait for config to write to file---
+2026-12-15 02:00:00,825 TADA INFO test maestro_raft_test ended
+782855 exited
