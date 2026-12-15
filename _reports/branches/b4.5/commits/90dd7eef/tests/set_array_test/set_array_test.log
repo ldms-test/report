@@ -1,0 +1,17 @@
+Tue Dec 15 01:38:21 AM CST 2026 DEBUG TARGET_PID: 571304
+Tue Dec 15 01:38:21 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/90dd7eef//tests/set_array_test/set_array_test.log
+T_END: 1797321201
+2026-12-15 01:38:22,102 TADA INFO starting test `set_array_test`
+2026-12-15 01:38:22,102 TADA INFO   test-id: f7a5a133059abe7e82224e603039228e28b7966696c46bddda8a9fedac474500
+2026-12-15 01:38:22,102 TADA INFO   test-suite: LDMSD
+2026-12-15 01:38:22,102 TADA INFO   test-name: set_array_test
+2026-12-15 01:38:22,102 TADA INFO   test-user: ldms-test
+2026-12-15 01:38:22,102 TADA INFO   commit-id: 90dd7eef60d859b7ea5722d8dab6742400d2daa8
+2026-12-15 01:38:22,102 __main__ INFO -- Get or create the cluster --
+2026-12-15 01:38:32,065 __main__ INFO -- Start daemons --
+2026-12-15 01:38:39,984 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-15 01:39:10,513 TADA INFO assertion 1, 1st update got some callbacks: verified hunk of 8 snapshots, passed
+2026-12-15 01:39:10,513 TADA INFO assertion 2, 2nd update got N callbacks: verified hunk of 5 snapshots, passed
+2026-12-15 01:39:10,513 TADA INFO assertion 3, 3nd update got N callbacks: verified hunk of 5 snapshots, passed
+2026-12-15 01:39:10,515 TADA INFO test set_array_test ended
+571304 exited
