@@ -1,0 +1,24 @@
+Tue Dec 15 02:00:29 AM CST 2026 DEBUG TARGET_PID: 804208
+Tue Dec 15 02:00:29 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/90dd7eef//tests/updtr_add_test/updtr_add_test.log
+T_END: 1797322529
+2026-12-15 02:00:30,468 __main__ INFO -- Get or create the cluster --
+2026-12-15 02:00:30,468 TADA INFO starting test `updtr_add test`
+2026-12-15 02:00:30,468 TADA INFO   test-id: a4984acc59b2fcc424db2915640fe3ba1434ab8f1ecbfa3a983294c93d48a7ee
+2026-12-15 02:00:30,468 TADA INFO   test-suite: LDMSD
+2026-12-15 02:00:30,468 TADA INFO   test-name: updtr_add test
+2026-12-15 02:00:30,468 TADA INFO   test-user: ldms-test
+2026-12-15 02:00:30,468 TADA INFO   commit-id: 90dd7eef60d859b7ea5722d8dab6742400d2daa8
+2026-12-15 02:00:42,316 __main__ INFO -- Start daemons --
+2026-12-15 02:01:05,026 __main__ INFO Waiting ... for all LDMSDs to start
+2026-12-15 02:01:05,165 __main__ INFO All LDMSDs are up.
+2026-12-15 02:01:05,309 TADA INFO assertion 1, Add an updater with a negative interval: report(rc = 22) == expect(rc = 22), passed
+2026-12-15 02:01:05,456 TADA INFO assertion 2, Add an updater with a zero interval: report(rc = 22) == expect(rc = 22), passed
+2026-12-15 02:01:05,603 TADA INFO assertion 3, Add an updater with an alphabet interval: report(rc = 22) == expect(rc = 22), passed
+2026-12-15 02:01:05,749 TADA INFO assertion 4, Add an updater with a negative offset: report(rc = 0) == expect(rc = 0), passed
+2026-12-15 02:01:05,892 TADA INFO assertion 5, Add an updater with an alphabet offset: report(rc = 22) == expect(rc = 22), passed
+2026-12-15 02:01:06,182 TADA INFO assertion 6, Add an updater without an offset: report(rc = 0, status = [{'name': 'without_offset', 'interval': '1000000', 'offset': '0', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': []}]) == expect(rc = 0, status = [{'name': 'without_offset', 'interval': '1000000', 'offset': '0', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': []}]), passed
+2026-12-15 02:01:06,471 TADA INFO assertion 7, Add an updater with a valid offset: report(rc = 0, status = [{'name': 'with_offset', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': []}]) == expect(rc = 0, status = [{'name': 'with_offset', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': []}]), passed
+2026-12-15 02:01:06,612 TADA INFO assertion 8, Add an updater with an existing name: report(rc = 17) == expect(rc = 17), passed
+2026-12-15 02:01:06,612 __main__ INFO --- done ---
+2026-12-15 02:01:06,614 TADA INFO test updtr_add test ended
+804208 exited
