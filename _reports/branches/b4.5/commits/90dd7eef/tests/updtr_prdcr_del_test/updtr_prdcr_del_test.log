@@ -1,0 +1,20 @@
+Tue Dec 15 02:04:15 AM CST 2026 DEBUG TARGET_PID: 827114
+Tue Dec 15 02:04:15 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/90dd7eef//tests/updtr_prdcr_del_test/updtr_prdcr_del_test.log
+T_END: 1797322755
+2026-12-15 02:04:16,484 __main__ INFO -- Get or create the cluster --
+2026-12-15 02:04:16,485 TADA INFO starting test `updtr_add test`
+2026-12-15 02:04:16,485 TADA INFO   test-id: f76a207a75afaa32a5579709bec01d7286afb795e0788d94a313987ecd3442a7
+2026-12-15 02:04:16,485 TADA INFO   test-suite: LDMSD
+2026-12-15 02:04:16,485 TADA INFO   test-name: updtr_add test
+2026-12-15 02:04:16,485 TADA INFO   test-user: ldms-test
+2026-12-15 02:04:16,485 TADA INFO   commit-id: 90dd7eef60d859b7ea5722d8dab6742400d2daa8
+2026-12-15 02:04:28,309 __main__ INFO -- Start daemons --
+2026-12-15 02:04:51,258 __main__ INFO Waiting ... for all LDMSDs to start
+2026-12-15 02:04:51,388 __main__ INFO All LDMSDs are up.
+2026-12-15 02:04:51,531 TADA INFO assertion 1, Send updtr_prdcr_del with an invalid regex: report(rc = 22) == expect(rc = 22), passed
+2026-12-15 02:04:51,675 TADA INFO assertion 2, Send updtr_prdcr_del to a running updater: report(rc = 16) == expect(rc = 16), passed
+2026-12-15 02:04:51,821 TADA INFO assertion 3, Send updtr_prdcr_del to a non-existing updater: report(rc = 2) == expect(rc = 2), passed
+2026-12-15 02:04:52,100 TADA INFO assertion 4, Send updtr_prdcr_del successfully: report(rc = 0, status = [{'name': 'all', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': [{'name': 'sampler-2', 'host': 'sampler-2', 'port': 10000, 'transport': 'sock', 'state': 'CONNECTED'}]}]) == expect(rc = 0, status = [{'name': 'all', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': [{'name': 'sampler-2', 'host': 'sampler-2', 'port': 10000, 'transport': 'sock', 'state': 'CONNECTED'}]}], passed
+2026-12-15 02:04:52,100 __main__ INFO --- done ---
+2026-12-15 02:04:52,101 TADA INFO test updtr_add test ended
+827114 exited
