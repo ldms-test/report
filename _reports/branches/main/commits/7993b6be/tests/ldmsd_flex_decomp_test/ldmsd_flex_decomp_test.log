@@ -1,0 +1,57 @@
+Tue Dec 15 01:27:16 AM CST 2026 DEBUG TARGET_PID: 415200
+Tue Dec 15 01:27:16 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/7993b6be//tests/ldmsd_flex_decomp_test/ldmsd_flex_decomp_test.log
+T_END: 1797320536
+2026-12-15 01:27:17,889 TADA INFO starting test `ldmsd_flex_decomp_test`
+2026-12-15 01:27:17,889 TADA INFO   test-id: 00059e0824a304ae16b1d1cc038b4184904260ecef61f9c9c2b87b5d67cd4c11
+2026-12-15 01:27:17,889 TADA INFO   test-suite: LDMSD
+2026-12-15 01:27:17,889 TADA INFO   test-name: ldmsd_flex_decomp_test
+2026-12-15 01:27:17,889 TADA INFO   test-user: ldms-test
+2026-12-15 01:27:17,889 TADA INFO   commit-id: 7993b6bedf699851708b8c6db6349fdc6b7b87c3
+2026-12-15 01:27:17,890 __main__ INFO -- Get or create the cluster --
+2026-12-15 01:27:37,089 __main__ INFO -- Start daemons --
+2026-12-15 01:28:18,254 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-15 01:29:00,310 TADA INFO assertion 1, test_sampler_95772b6 sos schema check: OK, passed
+2026-12-15 01:29:00,310 TADA INFO assertion 2, record_sampler_e1f021f sos schema check: OK, passed
+2026-12-15 01:29:00,310 TADA INFO assertion 3, fill sos schema check: OK, passed
+2026-12-15 01:29:00,310 TADA INFO assertion 4, filter sos schema check: OK, passed
+2026-12-15 01:29:00,311 TADA INFO assertion 5, record sos schema check: OK, passed
+2026-12-15 01:29:00,311 TADA INFO assertion 6, meta_test sos schema check: OK, passed
+2026-12-15 01:29:00,311 TADA INFO assertion 7, meta_record sos schema check: OK, passed
+2026-12-15 01:29:00,311 TADA INFO assertion 8, test_sampler_95772b6 csv schema check: OK, passed
+2026-12-15 01:29:00,311 TADA INFO assertion 9, record_sampler_e1f021f csv schema check: OK, passed
+2026-12-15 01:29:00,311 TADA INFO assertion 10, fill csv schema check: OK, passed
+2026-12-15 01:29:00,311 TADA INFO assertion 11, filter csv schema check: OK, passed
+2026-12-15 01:29:00,311 TADA INFO assertion 12, record csv schema check: OK, passed
+2026-12-15 01:29:00,312 TADA INFO assertion 13, meta_test csv schema check: OK, passed
+2026-12-15 01:29:00,312 TADA INFO assertion 14, meta_record csv schema check: OK, passed
+2026-12-15 01:29:00,312 TADA INFO assertion 15, test_sampler_95772b6 kafka schema check: OK, passed
+2026-12-15 01:29:00,312 TADA INFO assertion 16, record_sampler_e1f021f kafka schema check: OK, passed
+2026-12-15 01:29:00,312 TADA INFO assertion 17, fill kafka schema check: OK, passed
+2026-12-15 01:29:00,312 TADA INFO assertion 18, filter kafka schema check: OK, passed
+2026-12-15 01:29:00,312 TADA INFO assertion 19, record kafka schema check: OK, passed
+2026-12-15 01:29:00,313 TADA INFO assertion 20, meta_test kafka schema check: OK, passed
+2026-12-15 01:29:00,313 TADA INFO assertion 21, meta_record kafka schema check: OK, passed
+2026-12-15 01:29:00,313 TADA INFO assertion 22, test_sampler_95772b6 sos data check: OK, passed
+2026-12-15 01:29:00,332 TADA INFO assertion 23, record_sampler_e1f021f sos data check: OK, passed
+2026-12-15 01:29:00,333 TADA INFO assertion 24, fill sos data check: OK, passed
+2026-12-15 01:29:00,333 TADA INFO assertion 25, filter sos data check: OK, passed
+2026-12-15 01:29:00,335 TADA INFO assertion 26, record sos data check: OK, passed
+2026-12-15 01:29:00,336 TADA INFO assertion 27, meta_test sos data check: OK, passed
+2026-12-15 01:29:00,337 TADA INFO assertion 28, meta_record sos data check: OK, passed
+2026-12-15 01:29:00,338 TADA INFO assertion 29, test_sampler_95772b6 csv data check: OK, passed
+2026-12-15 01:29:00,354 TADA INFO assertion 30, record_sampler_e1f021f csv data check: OK, passed
+2026-12-15 01:29:00,355 TADA INFO assertion 31, fill csv data check: OK, passed
+2026-12-15 01:29:00,356 TADA INFO assertion 32, filter csv data check: OK, passed
+2026-12-15 01:29:00,357 TADA INFO assertion 33, record csv data check: OK, passed
+2026-12-15 01:29:00,359 TADA INFO assertion 34, meta_test csv data check: OK, passed
+2026-12-15 01:29:00,360 TADA INFO assertion 35, meta_record csv data check: OK, passed
+2026-12-15 01:29:00,360 TADA INFO assertion 36, test_sampler_95772b6 kafka data check: OK, passed
+2026-12-15 01:29:00,364 TADA INFO assertion 37, record_sampler_e1f021f kafka data check: OK, passed
+2026-12-15 01:29:00,365 TADA INFO assertion 38, fill kafka data check: OK, passed
+2026-12-15 01:29:00,365 TADA INFO assertion 39, filter kafka data check: OK, passed
+2026-12-15 01:29:00,366 TADA INFO assertion 40, record kafka data check: OK, passed
+2026-12-15 01:29:00,366 TADA INFO assertion 41, meta_test kafka data check: OK, passed
+2026-12-15 01:29:00,367 TADA INFO assertion 42, meta_record kafka data check: OK, passed
+2026-12-15 01:29:00,367 TADA INFO test ldmsd_flex_decomp_test ended
+2026-12-15 01:29:00,368 TADA INFO test ldmsd_flex_decomp_test ended
+415200 exited
