@@ -1,0 +1,29 @@
+Tue Dec 15 01:19:51 AM CST 2026 DEBUG TARGET_PID: 324855
+Tue Dec 15 01:19:51 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/7993b6be//tests/ldmsd_decomp_static_omit_test/ldmsd_decomp_static_omit_test.log
+T_END: 1797320091
+/home/ldms-test/var/main/ldms-test/ldmsd_decomp_static_omit_test:477: SyntaxWarning: invalid escape sequence '\['
+  VA_RE = re.compile('([^[]+)\[(.*)\]')
+2026-12-15 01:19:52,297 TADA INFO starting test `ldmsd_decomp_static_omit_test`
+2026-12-15 01:19:52,297 TADA INFO   test-id: 93a117cac35c0f56f8ff1cdd4955d35cb3c830ddab58b541f5def2e391b6c52b
+2026-12-15 01:19:52,297 TADA INFO   test-suite: LDMSD
+2026-12-15 01:19:52,297 TADA INFO   test-name: ldmsd_decomp_static_omit_test
+2026-12-15 01:19:52,297 TADA INFO   test-user: ldms-test
+2026-12-15 01:19:52,297 TADA INFO   commit-id: 7993b6bedf699851708b8c6db6349fdc6b7b87c3
+2026-12-15 01:19:52,297 __main__ INFO -- Get or create the cluster --
+2026-12-15 01:20:11,202 __main__ INFO -- Start daemons --
+2026-12-15 01:20:51,568 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-15 01:21:19,828 TADA INFO assertion 1, `static` decomposition, filter sos schema check: OK, passed
+2026-12-15 01:21:19,828 TADA INFO assertion 2, `static` decomposition, record sos schema check: OK, passed
+2026-12-15 01:21:19,829 TADA INFO assertion 3, `static` decomposition, filter csv schema check: OK, passed
+2026-12-15 01:21:19,829 TADA INFO assertion 4, `static` decomposition, record csv schema check: OK, passed
+2026-12-15 01:21:19,829 TADA INFO assertion 5, `static` decomposition, filter kafka schema check: OK, passed
+2026-12-15 01:21:19,829 TADA INFO assertion 6, `static` decomposition, record kafka schema check: OK, passed
+2026-12-15 01:21:19,830 TADA INFO assertion 7, `static` decomposition, filter sos data check: OK, passed
+2026-12-15 01:21:19,831 TADA INFO assertion 8, `static` decomposition, record sos data check: OK, passed
+2026-12-15 01:21:19,832 TADA INFO assertion 9, `static` decomposition, filter csv data check: OK, passed
+2026-12-15 01:21:19,833 TADA INFO assertion 10, `static` decomposition, record csv data check: OK, passed
+2026-12-15 01:21:19,834 TADA INFO assertion 11, `static` decomposition, filter kafka data check: OK, passed
+2026-12-15 01:21:19,834 TADA INFO assertion 12, `static` decomposition, record kafka data check: OK, passed
+2026-12-15 01:21:19,835 TADA INFO test ldmsd_decomp_static_omit_test ended
+2026-12-15 01:21:19,836 TADA INFO test ldmsd_decomp_static_omit_test ended
+324855 exited
