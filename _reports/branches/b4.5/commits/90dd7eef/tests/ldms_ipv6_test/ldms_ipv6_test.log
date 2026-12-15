@@ -1,0 +1,25 @@
+Tue Dec 15 02:36:58 AM CST 2026 DEBUG TARGET_PID: 1029733
+Tue Dec 15 02:36:58 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/90dd7eef//tests/ldms_ipv6_test/ldms_ipv6_test.log
+T_END: 1797324718
+/home/ldms-test/var/b4.5/ldms-test/ldms_ipv6_test:277: SyntaxWarning: invalid escape sequence '\s'
+  ADDR_RE = re.compile("Address\s+:\s+([^\n]+)\n")
+2026-12-15 02:36:59,713 TADA INFO starting test `ldms_ipv6_test`
+2026-12-15 02:36:59,713 TADA INFO   test-id: 562794369209efeca699dc9b26c4d0937c1cd31d3082b325683bc82b318cd059
+2026-12-15 02:36:59,713 TADA INFO   test-suite: LDMSD
+2026-12-15 02:36:59,713 TADA INFO   test-name: ldms_ipv6_test
+2026-12-15 02:36:59,713 TADA INFO   test-user: ldms-test
+2026-12-15 02:36:59,713 TADA INFO   commit-id: 90dd7eef60d859b7ea5722d8dab6742400d2daa8
+2026-12-15 02:36:59,714 __main__ INFO -- Get or create the cluster --
+2026-12-15 02:37:11,594 __main__ INFO -- Start daemons --
+2026-12-15 02:37:35,232 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-15 02:37:37,232 root INFO starting python /tada-src/python/pypubsub.py on ldms-test-ldms_ipv6_test-90dd7ee-samp 
+2026-12-15 02:37:39,435 root INFO starting python /tada-src/python/pypubsub.py on ldms-test-ldms_ipv6_test-90dd7ee-agg-2 
+2026-12-15 02:37:43,725 TADA INFO assertion 1, ldms_ls to samp using IPv6: expecting ['fdf9:db0c:4963::5'], got ['fdf9:db0c:4963::5'], passed
+2026-12-15 02:37:43,815 TADA INFO assertion 2, ldms_ls to agg-2 using IPv6: expecting ['fdf9:db0c:4963::5'], got ['fdf9:db0c:4963::5'], passed
+2026-12-15 02:37:43,815 TADA INFO assertion 3, ldms_ls to agg-2 contains 'samp/meminfo': samp/meminfo found, passed
+2026-12-15 02:37:46,817 TADA INFO assertion 4, python msg publish using IPv6: verified, passed
+2026-12-15 02:37:49,819 TADA INFO assertion 5, python msg subscribe using IPv6: verified, passed
+2026-12-15 02:37:50,320 TADA INFO assertion 6, steam data contain IPv6 addressing: expecting fdf9:db0c:4963::5, got fdf9:db0c:4963::5, passed
+2026-12-15 02:37:50,500 TADA INFO assertion 7, msg stats reported IPv6 addresses: Expecting fdf9:db0c:4963::3, got fdf9:db0c:4963::3, passed
+2026-12-15 02:37:50,502 TADA INFO test ldms_ipv6_test ended
+1029733 exited
