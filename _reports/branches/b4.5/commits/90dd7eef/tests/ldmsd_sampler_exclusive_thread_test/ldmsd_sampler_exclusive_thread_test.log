@@ -1,0 +1,19 @@
+Tue Dec 15 02:55:07 AM CST 2026 DEBUG TARGET_PID: 1187183
+Tue Dec 15 02:55:07 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/90dd7eef//tests/ldmsd_sampler_exclusive_thread_test/ldmsd_sampler_exclusive_thread_test.log
+T_END: 1797325807
+2026-12-15 02:55:08,621 TADA INFO starting test `ldmsd_sampler_exclusive_thread_test`
+2026-12-15 02:55:08,621 TADA INFO   test-id: c2ac7e8a72b14ae054a1abd74d0636481857ee6073a9784b816e029b449be5e3
+2026-12-15 02:55:08,621 TADA INFO   test-suite: LDMSD
+2026-12-15 02:55:08,621 TADA INFO   test-name: ldmsd_sampler_exclusive_thread_test
+2026-12-15 02:55:08,621 TADA INFO   test-user: ldms-test
+2026-12-15 02:55:08,621 TADA INFO   commit-id: 90dd7eef60d859b7ea5722d8dab6742400d2daa8
+2026-12-15 02:55:08,622 __main__ INFO -- Get or create the cluster --
+2026-12-15 02:55:16,887 __main__ INFO -- Start daemons --
+2026-12-15 02:55:24,614 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-15 02:55:29,614 root INFO starting python  on ldms-test-ldmsd_sampler_exclusive_thread_test-90dd7ee-node-1 
+2026-12-15 02:55:36,474 TADA INFO assertion 1, meminfo run with exclusive thread: verified, passed
+2026-12-15 02:55:40,619 TADA INFO assertion 2, meminfo stop; exclusive thread exited: verified, passed
+2026-12-15 02:55:44,262 TADA INFO assertion 3, meminfo start with exclusive_thread=0: verified, passed
+2026-12-15 02:55:48,904 TADA INFO assertion 4, meminfo restart with exclusive_thread=1: verified, passed
+2026-12-15 02:55:48,905 TADA INFO test ldmsd_sampler_exclusive_thread_test ended
+1187183 exited
