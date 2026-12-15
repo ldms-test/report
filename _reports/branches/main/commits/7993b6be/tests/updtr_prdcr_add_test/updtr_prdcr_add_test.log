@@ -1,0 +1,21 @@
+Tue Dec 15 02:51:48 AM CST 2026 DEBUG TARGET_PID: 1167196
+Tue Dec 15 02:51:48 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/7993b6be//tests/updtr_prdcr_add_test/updtr_prdcr_add_test.log
+T_END: 1797325608
+2026-12-15 02:51:49,825 __main__ INFO -- Get or create the cluster --
+2026-12-15 02:51:49,825 TADA INFO starting test `updtr_add test`
+2026-12-15 02:51:49,825 TADA INFO   test-id: 21530c4b44beea88542c467d7802c27b46d0d85204e90cda112b1510817241d3
+2026-12-15 02:51:49,825 TADA INFO   test-suite: LDMSD
+2026-12-15 02:51:49,825 TADA INFO   test-name: updtr_add test
+2026-12-15 02:51:49,825 TADA INFO   test-user: ldms-test
+2026-12-15 02:51:49,825 TADA INFO   commit-id: 7993b6bedf699851708b8c6db6349fdc6b7b87c3
+2026-12-15 02:52:01,682 __main__ INFO -- Start daemons --
+2026-12-15 02:52:24,388 __main__ INFO Waiting ... for all LDMSDs to start
+2026-12-15 02:52:24,518 __main__ INFO All LDMSDs are up.
+2026-12-15 02:52:24,663 TADA INFO assertion 1, Send updtr_prdcr_add with an invalid regex: report(rc = 22) == expect(rc = 22), passed
+2026-12-15 02:52:24,960 TADA INFO assertion 2, Send updtr_prdcr_add with a regex matching no prdcrs: report(rc = 0, status = [{'name': 'all', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': []}]) == expect(rc = 0, status = [{'name': 'all', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': []}]), passed
+2026-12-15 02:52:25,248 TADA INFO assertion 3, Send updtr_prdcdr_add with a regex matching some prdcrs: report(rc = 0, status = [{'name': 'all', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': [{'name': 'sampler-1', 'host': 'sampler-1', 'port': 10000, 'transport': 'sock', 'state': 'CONNECTED'}]}]) == expect(rc = 0, status = [{'name': 'all', 'interval': '1000000', 'offset': '100000', 'sync': 'true', 'mode': 'Pull', 'auto': 'false', 'state': 'STOPPED', 'producers': [{'name': 'sampler-1', 'host': 'sampler-1', 'port': 10000, 'transport': 'sock', 'state': 'CONNECTED'}]}]), passed
+2026-12-15 02:52:25,392 TADA INFO assertion 4, Send updtr_prdcdr_add to a running updtr: report(rc = 16) == expect(rc = 16), passed
+2026-12-15 02:52:25,538 TADA INFO assertion 5, Send updtr_prdcr_add to a not-existing updtr: report(rc = 2) == expect(rc = 2), passed
+2026-12-15 02:52:25,538 __main__ INFO --- done ---
+2026-12-15 02:52:25,540 TADA INFO test updtr_add test ended
+1167196 exited
