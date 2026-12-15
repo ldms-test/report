@@ -1,0 +1,32 @@
+Tue Dec 15 01:22:31 AM CST 2026 DEBUG TARGET_PID: 354166
+Tue Dec 15 01:22:31 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/90dd7eef//tests/ldmsd_ctrl_test/ldmsd_ctrl_test.log
+T_END: 1797320251
+/home/ldms-test/var/b4.5/ldms-test/ldmsd_ctrl_test:381: SyntaxWarning: invalid escape sequence '\s'
+  if not re.match(".*\sCONNECTED.*", out[3]) \
+/home/ldms-test/var/b4.5/ldms-test/ldmsd_ctrl_test:382: SyntaxWarning: invalid escape sequence '\s'
+  or not re.match("node-1/meminfo\s.*\sREADY\s*.*", out[4]):
+/home/ldms-test/var/b4.5/ldms-test/ldmsd_ctrl_test:389: SyntaxWarning: invalid escape sequence '\s'
+  if not re.match("updtr\s+.*\sRUNNING\s*.*", out[3]) \
+/home/ldms-test/var/b4.5/ldms-test/ldmsd_ctrl_test:390: SyntaxWarning: invalid escape sequence '\s'
+  or not re.match("prdcr\s+.*\sCONNECTED.*", out[4]):
+2026-12-15 01:22:31,947 TADA INFO starting test `ldmsd_ctrl_test`
+2026-12-15 01:22:31,947 TADA INFO   test-id: 0211c9a1e4be132bb749946ae4c5b8dbd8ba3c230519f78e9ed0f0c4e70e7d82
+2026-12-15 01:22:31,947 TADA INFO   test-suite: LDMSD
+2026-12-15 01:22:31,947 TADA INFO   test-name: ldmsd_ctrl_test
+2026-12-15 01:22:31,947 TADA INFO   test-user: ldms-test
+2026-12-15 01:22:31,947 TADA INFO   commit-id: 90dd7eef60d859b7ea5722d8dab6742400d2daa8
+2026-12-15 01:22:31,948 __main__ INFO -- Get or create the cluster --
+2026-12-15 01:22:46,061 __main__ INFO -- Start daemons --
+2026-12-15 01:23:09,262 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-15 01:23:15,366 TADA INFO assertion 1, ldmsd_controller interactive session: connected, passed
+2026-12-15 01:23:16,469 TADA INFO assertion 2, ldmsctl interactive session: connected, passed
+2026-12-15 01:23:17,070 TADA INFO assertion 3, ldmsd_controller start bogus producer: expected output verified, passed
+2026-12-15 01:23:17,670 TADA INFO assertion 4, ldmsctl start bogus producer: expected output verified, passed
+2026-12-15 01:23:18,271 TADA INFO assertion 5, ldmsd_controller bogus command: expected output verified, passed
+2026-12-15 01:23:18,872 TADA INFO assertion 6, ldmsctl bogus command: expected output verified, passed
+2026-12-15 01:23:19,473 TADA INFO assertion 7, ldmsd_controller load bogus plugin: expected output verified, passed
+2026-12-15 01:23:20,073 TADA INFO assertion 8, ldmsctl load bogus plugin: expected output verified, passed
+2026-12-15 01:23:37,209 TADA INFO assertion 9, ldmsd_controller prdcr/updtr: verified, passed
+2026-12-15 01:23:54,330 TADA INFO assertion 10, ldmsctl prdcr/updtr: verified, passed
+2026-12-15 01:23:54,333 TADA INFO test ldmsd_ctrl_test ended
+354166 exited
