@@ -1,0 +1,22 @@
+Tue Dec 15 02:11:16 AM CST 2026 DEBUG TARGET_PID: 876895
+Tue Dec 15 02:11:16 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/7993b6be//tests/ldms_rate_test/ldms_rate_test.log
+T_END: 1797323176
+2026-12-15 02:11:17,384 TADA INFO starting test `ldms_rate_test`
+2026-12-15 02:11:17,384 TADA INFO   test-id: 0fedcabd6a99e6ce30ae8041752317793a143459b16ff67ae82ddac0e9e6e74d
+2026-12-15 02:11:17,384 TADA INFO   test-suite: LDMSD
+2026-12-15 02:11:17,384 TADA INFO   test-name: ldms_rate_test
+2026-12-15 02:11:17,384 TADA INFO   test-user: ldms-test
+2026-12-15 02:11:17,384 TADA INFO   commit-id: 7993b6bedf699851708b8c6db6349fdc6b7b87c3
+2026-12-15 02:11:17,385 __main__ INFO -- Get or create the cluster --
+2026-12-15 02:11:25,766 __main__ INFO -- Start daemons --
+2026-12-15 02:11:26,173 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-15 02:11:28,173 root INFO starting python /tada-src/python/ldms_rate.py on ldms-test-ldms_rate_test-7993b6b-node-1 
+2026-12-15 02:11:30,377 root INFO starting python /tada-src/python/ldms_rate.py on ldms-test-ldms_rate_test-7993b6b-node-1 
+2026-12-15 02:12:04,508 TADA INFO assertion 1, Publisher cannot publish all data (rail rate limit): received msg data is limited, passed
+2026-12-15 02:12:05,009 TADA INFO assertion 2, Publisher get a rate limit error: publisher got rate limit errors, passed
+2026-12-15 02:12:05,009 TADA INFO assertion 3, After the wait, the publisher can publish: msg data received, passed
+2026-12-15 02:12:05,009 TADA INFO assertion 4, Publisher cannot publish all data (msg rate limit): received msg data is limited, passed
+2026-12-15 02:12:05,510 TADA INFO assertion 5, Publisher get a rate limit error (by channel): publisher got rate limit errors, passed
+2026-12-15 02:12:05,510 TADA INFO assertion 6, After the wait, the publisher can publish (by channel): msg data received, passed
+2026-12-15 02:12:05,512 TADA INFO test ldms_rate_test ended
+876895 exited
