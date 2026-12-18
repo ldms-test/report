@@ -1,0 +1,29 @@
+Fri Dec 18 01:06:39 AM CST 2026 DEBUG TARGET_PID: 205373
+Fri Dec 18 01:06:39 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/5e678b80//tests/agg_slurm_test/agg_slurm_test.log
+T_END: 1797578499
+2026-12-18 01:06:41,407 TADA INFO starting test `agg_slurm_test`
+2026-12-18 01:06:41,407 TADA INFO   test-id: 665f952f1b5fe18f0cc36f9a50ff2201ab71461d6074dbd93dd720dabaf206a5
+2026-12-18 01:06:41,407 TADA INFO   test-suite: LDMSD
+2026-12-18 01:06:41,407 TADA INFO   test-name: agg_slurm_test
+2026-12-18 01:06:41,407 TADA INFO   test-user: ldms-test
+2026-12-18 01:06:41,408 TADA INFO   commit-id: 5e678b8043d77e729dd8cd8f8b96fde9a9fa7640
+2026-12-18 01:06:41,408 __main__ INFO -- Get or create the cluster --
+2026-12-18 01:06:58,770 __main__ INFO -- Preparing syspapi JSON file --
+2026-12-18 01:06:58,815 __main__ INFO -- Preparing jobpapi JSON file --
+2026-12-18 01:06:58,863 __main__ INFO -- Preparing job script & programs --
+2026-12-18 01:06:59,404 __main__ INFO -- Start daemons --
+2026-12-18 01:07:39,695 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-18 01:07:44,695 __main__ INFO -- ldms_ls to agg-2 --
+2026-12-18 01:07:44,784 TADA INFO assertion 1, ldms_ls agg-2: dir result verified, passed
+2026-12-18 01:07:44,830 __main__ INFO -- Give syspapi some time to work before submitting job --
+2026-12-18 01:07:49,830 __main__ INFO -- Submitting jobs --
+2026-12-18 01:07:49,884 __main__ INFO job_one: 1
+2026-12-18 01:07:49,937 __main__ INFO job_two: 2
+2026-12-18 01:07:59,938 __main__ INFO -- Cancelling jobs --
+2026-12-18 01:07:59,938 __main__ INFO job_one: 1
+2026-12-18 01:07:59,993 __main__ INFO job_two: 2
+2026-12-18 01:09:10,811 TADA INFO assertion 2, slurm data verification: get expected data from store, passed
+2026-12-18 01:09:10,811 TADA INFO assertion 3, meminfo data verification: checked, passed
+2026-12-18 01:09:10,811 TADA INFO assertion 4, (SYS/JOB) PAPI data verification: No data missing, passed
+2026-12-18 01:09:10,813 TADA INFO test agg_slurm_test ended
+205373 exited
