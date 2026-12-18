@@ -1,0 +1,425 @@
+Fri Dec 18 02:16:14 AM CST 2026 DEBUG TARGET_PID: 922391
+Fri Dec 18 02:16:14 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/5e678b80//tests/ldms_msg_test/ldms_msg_test.log
+T_END: 1797582674
+2026-12-18 02:16:15,506 TADA INFO starting test `ldms_msg_test`
+2026-12-18 02:16:15,506 TADA INFO   test-id: 3226286e42117ff3b0e73e5f88f761eda8226d59958c39e3536a7cd37c370813
+2026-12-18 02:16:15,506 TADA INFO   test-suite: LDMSD
+2026-12-18 02:16:15,506 TADA INFO   test-name: ldms_msg_test
+2026-12-18 02:16:15,506 TADA INFO   test-user: ldms-test
+2026-12-18 02:16:15,506 TADA INFO   commit-id: 5e678b8043d77e729dd8cd8f8b96fde9a9fa7640
+2026-12-18 02:16:15,507 __main__ INFO -- Get or create the cluster --
+2026-12-18 02:16:36,204 __main__ INFO -- Adding 'foo' and 'bar' users --
+2026-12-18 02:16:38,367 __main__ INFO -- Start daemons --
+2026-12-18 02:16:44,091 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-18 02:16:46,091 __main__ INFO start interactive msg servers
+2026-12-18 02:16:46,091 __main__ INFO starting /tada-src/python/ldms_msg_server.py on ldms-test-ldms_msg_test-5e678b8-node-7 
+2026-12-18 02:16:48,295 __main__ INFO starting /tada-src/python/ldms_msg_server.py on ldms-test-ldms_msg_test-5e678b8-node-6 
+2026-12-18 02:16:50,498 __main__ INFO starting /tada-src/python/ldms_msg_server.py on ldms-test-ldms_msg_test-5e678b8-node-5 
+2026-12-18 02:16:52,701 __main__ INFO starting /tada-src/python/ldms_msg_server.py on ldms-test-ldms_msg_test-5e678b8-node-4 
+2026-12-18 02:16:54,904 __main__ INFO starting /tada-src/python/ldms_msg_server.py on ldms-test-ldms_msg_test-5e678b8-node-3 
+2026-12-18 02:16:57,107 __main__ INFO starting /tada-src/python/ldms_msg_server.py on ldms-test-ldms_msg_test-5e678b8-node-2 
+2026-12-18 02:16:59,310 __main__ INFO starting /tada-src/python/ldms_msg_server.py on ldms-test-ldms_msg_test-5e678b8-node-1 
+2026-12-18 02:17:01,514 __main__ INFO starting /tada-src/python/ldms_msg_publish.py on ldms-test-ldms_msg_test-5e678b8-node-4 
+2026-12-18 02:17:04,218 __main__ INFO starting /tada-src/python/ldms_msg_publish.py on ldms-test-ldms_msg_test-5e678b8-node-5 
+2026-12-18 02:17:06,922 __main__ INFO starting /tada-src/python/ldms_msg_publish.py on ldms-test-ldms_msg_test-5e678b8-node-6 
+2026-12-18 02:17:09,625 __main__ INFO starting /tada-src/python/ldms_msg_publish.py on ldms-test-ldms_msg_test-5e678b8-node-7 
+2026-12-18 02:17:12,329 __main__ INFO starting /tada-src/python/ldms_msg_publish.py on ldms-test-ldms_msg_test-5e678b8-node-4 as foo
+2026-12-18 02:17:15,033 __main__ INFO starting /tada-src/python/ldms_msg_publish.py on ldms-test-ldms_msg_test-5e678b8-node-4 as bar
+2026-12-18 02:17:17,737 __main__ INFO starting /tada-src/python/ldms_msg_client.py on ldms-test-ldms_msg_test-5e678b8-node-8 as foo
+2026-12-18 02:17:20,441 TADA INFO assertion 1, Publishing oversize data results in an error: checking..., passed
+2026-12-18 02:17:20,945 __main__ INFO getting data from srv1
+2026-12-18 02:17:23,449 __main__ INFO getting data from srv2
+2026-12-18 02:17:25,952 __main__ INFO getting data from srv3
+2026-12-18 02:17:28,455 __main__ INFO getting data from srv4
+2026-12-18 02:17:30,959 __main__ INFO getting data from srv5
+2026-12-18 02:17:33,462 __main__ INFO getting data from srv6
+2026-12-18 02:17:35,966 __main__ INFO getting data from srv7
+2026-12-18 02:17:38,469 __main__ INFO getting data from cli8foo
+2026-12-18 02:17:40,972 TADA INFO assertion 2, JSON support (l3-msg): client data verified, passed
+2026-12-18 02:17:40,972 __main__ INFO publishing 'four' on l3-msg by pub4
+2026-12-18 02:17:41,473 __main__ INFO publishing 'five' on l3-msg by pub5
+2026-12-18 02:17:41,974 __main__ INFO publishing 'six' on l3-msg by pub6
+2026-12-18 02:17:42,475 __main__ INFO publishing 'seven' on l3-msg by pub7
+2026-12-18 02:17:42,976 TADA INFO assertion 301, send-quota taken: quota: [117], passed
+2026-12-18 02:17:42,976 __main__ INFO obtaining all client data (0)
+2026-12-18 02:17:42,976 __main__ INFO getting data from srv1
+2026-12-18 02:17:45,479 __main__ INFO getting data from srv2
+2026-12-18 02:17:47,983 __main__ INFO getting data from srv3
+2026-12-18 02:17:50,486 __main__ INFO getting data from srv4
+2026-12-18 02:17:52,989 __main__ INFO getting data from srv5
+2026-12-18 02:17:55,492 __main__ INFO getting data from srv6
+2026-12-18 02:17:57,996 __main__ INFO getting data from srv7
+2026-12-18 02:18:00,499 __main__ INFO getting data from cli8foo
+2026-12-18 02:18:03,004 __main__ INFO obtaining all client data (1)
+2026-12-18 02:18:03,004 __main__ INFO getting data from srv1
+2026-12-18 02:18:05,508 __main__ INFO getting data from srv2
+2026-12-18 02:18:08,012 __main__ INFO getting data from srv3
+2026-12-18 02:18:10,515 __main__ INFO getting data from srv4
+2026-12-18 02:18:13,018 __main__ INFO getting data from srv5
+2026-12-18 02:18:15,521 __main__ INFO getting data from srv6
+2026-12-18 02:18:18,024 __main__ INFO getting data from srv7
+2026-12-18 02:18:20,527 __main__ INFO getting data from cli8foo
+2026-12-18 02:18:23,031 __main__ INFO obtaining all client data (2)
+2026-12-18 02:18:23,031 __main__ INFO getting data from srv1
+2026-12-18 02:18:25,534 __main__ INFO getting data from srv2
+2026-12-18 02:18:28,037 __main__ INFO getting data from srv3
+2026-12-18 02:18:30,540 __main__ INFO getting data from srv4
+2026-12-18 02:18:33,043 __main__ INFO getting data from srv5
+2026-12-18 02:18:35,546 __main__ INFO getting data from srv6
+2026-12-18 02:18:38,049 __main__ INFO getting data from srv7
+2026-12-18 02:18:40,553 __main__ INFO getting data from cli8foo
+2026-12-18 02:18:43,057 __main__ INFO obtaining all client data (3)
+2026-12-18 02:18:43,057 __main__ INFO getting data from srv1
+2026-12-18 02:18:45,562 __main__ INFO getting data from srv2
+2026-12-18 02:18:48,065 __main__ INFO getting data from srv3
+2026-12-18 02:18:50,568 __main__ INFO getting data from srv4
+2026-12-18 02:18:53,071 __main__ INFO getting data from srv5
+2026-12-18 02:18:55,574 __main__ INFO getting data from srv6
+2026-12-18 02:18:58,078 __main__ INFO getting data from srv7
+2026-12-18 02:19:00,582 __main__ INFO getting data from cli8foo
+2026-12-18 02:19:03,587 TADA INFO assertion 302, send-quota returned: quota: [128], passed
+2026-12-18 02:19:03,587 TADA INFO assertion 303, msg delivery spread among rails: tids: {212, 214}, passed
+2026-12-18 02:19:03,587 TADA INFO assertion 3, l3-msg delivery: client data verified, passed
+2026-12-18 02:19:03,587 __main__ INFO publishing 'four' on l2-msg by pub4
+2026-12-18 02:19:04,088 __main__ INFO publishing 'five' on l2-msg by pub5
+2026-12-18 02:19:04,589 __main__ INFO publishing 'six' on l2-msg by pub6
+2026-12-18 02:19:05,090 __main__ INFO publishing 'seven' on l2-msg by pub7
+2026-12-18 02:19:05,591 __main__ INFO obtaining all client data (0)
+2026-12-18 02:19:05,591 __main__ INFO getting data from srv1
+2026-12-18 02:19:08,095 __main__ INFO getting data from srv2
+2026-12-18 02:19:10,598 __main__ INFO getting data from srv3
+2026-12-18 02:19:13,102 __main__ INFO getting data from srv4
+2026-12-18 02:19:15,606 __main__ INFO getting data from srv5
+2026-12-18 02:19:18,110 __main__ INFO getting data from srv6
+2026-12-18 02:19:20,614 __main__ INFO getting data from srv7
+2026-12-18 02:19:23,117 __main__ INFO getting data from cli8foo
+2026-12-18 02:19:25,621 __main__ INFO obtaining all client data (1)
+2026-12-18 02:19:25,621 __main__ INFO getting data from srv1
+2026-12-18 02:19:28,125 __main__ INFO getting data from srv2
+2026-12-18 02:19:30,629 __main__ INFO getting data from srv3
+2026-12-18 02:19:33,132 __main__ INFO getting data from srv4
+2026-12-18 02:19:35,635 __main__ INFO getting data from srv5
+2026-12-18 02:19:38,139 __main__ INFO getting data from srv6
+2026-12-18 02:19:40,642 __main__ INFO getting data from srv7
+2026-12-18 02:19:43,145 __main__ INFO getting data from cli8foo
+2026-12-18 02:19:45,649 TADA INFO assertion 4, l2-msg delivery: client data verified, passed
+2026-12-18 02:19:45,649 __main__ INFO publishing 'four' on l1-msg by pub4
+2026-12-18 02:19:46,150 __main__ INFO publishing 'five' on l1-msg by pub5
+2026-12-18 02:19:46,651 __main__ INFO publishing 'six' on l1-msg by pub6
+2026-12-18 02:19:47,152 __main__ INFO publishing 'seven' on l1-msg by pub7
+2026-12-18 02:19:47,653 __main__ INFO obtaining all client data (0)
+2026-12-18 02:19:47,653 __main__ INFO getting data from srv1
+2026-12-18 02:19:50,156 __main__ INFO getting data from srv2
+2026-12-18 02:19:52,659 __main__ INFO getting data from srv3
+2026-12-18 02:19:55,163 __main__ INFO getting data from srv4
+2026-12-18 02:19:57,666 __main__ INFO getting data from srv5
+2026-12-18 02:20:00,170 __main__ INFO getting data from srv6
+2026-12-18 02:20:02,673 __main__ INFO getting data from srv7
+2026-12-18 02:20:05,176 __main__ INFO getting data from cli8foo
+2026-12-18 02:20:07,680 __main__ INFO obtaining all client data (1)
+2026-12-18 02:20:07,680 __main__ INFO getting data from srv1
+2026-12-18 02:20:10,183 __main__ INFO getting data from srv2
+2026-12-18 02:20:12,686 __main__ INFO getting data from srv3
+2026-12-18 02:20:15,189 __main__ INFO getting data from srv4
+2026-12-18 02:20:17,693 __main__ INFO getting data from srv5
+2026-12-18 02:20:20,196 __main__ INFO getting data from srv6
+2026-12-18 02:20:22,699 __main__ INFO getting data from srv7
+2026-12-18 02:20:25,202 __main__ INFO getting data from cli8foo
+2026-12-18 02:20:27,706 TADA INFO assertion 5, l1-msg delivery: client data verified, passed
+2026-12-18 02:20:27,706 __main__ INFO publishing 'four' on x-msg by pub4
+2026-12-18 02:20:28,206 __main__ INFO publishing 'five' on x-msg by pub5
+2026-12-18 02:20:28,707 __main__ INFO publishing 'six' on x-msg by pub6
+2026-12-18 02:20:29,209 __main__ INFO publishing 'seven' on x-msg by pub7
+2026-12-18 02:20:29,710 __main__ INFO obtaining all client data (0)
+2026-12-18 02:20:29,710 __main__ INFO getting data from srv1
+2026-12-18 02:20:32,214 __main__ INFO getting data from srv2
+2026-12-18 02:20:34,717 __main__ INFO getting data from srv3
+2026-12-18 02:20:37,220 __main__ INFO getting data from srv4
+2026-12-18 02:20:39,724 __main__ INFO getting data from srv5
+2026-12-18 02:20:42,227 __main__ INFO getting data from srv6
+2026-12-18 02:20:44,730 __main__ INFO getting data from srv7
+2026-12-18 02:20:47,233 __main__ INFO getting data from cli8foo
+2026-12-18 02:20:49,737 __main__ INFO obtaining all client data (1)
+2026-12-18 02:20:49,737 __main__ INFO getting data from srv1
+2026-12-18 02:20:52,240 __main__ INFO getting data from srv2
+2026-12-18 02:20:54,743 __main__ INFO getting data from srv3
+2026-12-18 02:20:57,246 __main__ INFO getting data from srv4
+2026-12-18 02:20:59,749 __main__ INFO getting data from srv5
+2026-12-18 02:21:02,252 __main__ INFO getting data from srv6
+2026-12-18 02:21:04,755 __main__ INFO getting data from srv7
+2026-12-18 02:21:07,258 __main__ INFO getting data from cli8foo
+2026-12-18 02:21:09,762 TADA INFO assertion 6, x-msg delivery: client data verified, passed
+2026-12-18 02:21:09,762 __main__ INFO publishing 'four' on nada by pub4
+2026-12-18 02:21:10,262 __main__ INFO publishing 'five' on nada by pub5
+2026-12-18 02:21:10,763 __main__ INFO publishing 'six' on nada by pub6
+2026-12-18 02:21:11,264 __main__ INFO publishing 'seven' on nada by pub7
+2026-12-18 02:21:11,765 __main__ INFO obtaining all client data (0)
+2026-12-18 02:21:11,765 __main__ INFO getting data from srv1
+2026-12-18 02:21:14,267 __main__ INFO getting data from srv2
+2026-12-18 02:21:16,770 __main__ INFO getting data from srv3
+2026-12-18 02:21:19,273 __main__ INFO getting data from srv4
+2026-12-18 02:21:21,776 __main__ INFO getting data from srv5
+2026-12-18 02:21:24,279 __main__ INFO getting data from srv6
+2026-12-18 02:21:26,782 __main__ INFO getting data from srv7
+2026-12-18 02:21:29,285 __main__ INFO getting data from cli8foo
+2026-12-18 02:21:31,788 __main__ INFO obtaining all client data (1)
+2026-12-18 02:21:31,788 __main__ INFO getting data from srv1
+2026-12-18 02:21:34,291 __main__ INFO getting data from srv2
+2026-12-18 02:21:36,794 __main__ INFO getting data from srv3
+2026-12-18 02:21:39,297 __main__ INFO getting data from srv4
+2026-12-18 02:21:41,800 __main__ INFO getting data from srv5
+2026-12-18 02:21:44,303 __main__ INFO getting data from srv6
+2026-12-18 02:21:46,806 __main__ INFO getting data from srv7
+2026-12-18 02:21:49,309 __main__ INFO getting data from cli8foo
+2026-12-18 02:21:51,812 TADA INFO assertion 7, nada delivery: client data verified, passed
+2026-12-18 02:21:51,812 __main__ INFO publishing 'four' on l3-msg by pub4 (0400)
+2026-12-18 02:21:52,312 __main__ INFO publishing 'five' on l3-msg by pub5 (0400)
+2026-12-18 02:21:52,813 __main__ INFO publishing 'six' on l3-msg by pub6 (0400)
+2026-12-18 02:21:53,314 __main__ INFO publishing 'seven' on l3-msg by pub7 (0400)
+2026-12-18 02:21:53,815 __main__ INFO obtaining all client data (0)
+2026-12-18 02:21:53,815 __main__ INFO getting data from srv1
+2026-12-18 02:21:56,319 __main__ INFO getting data from srv2
+2026-12-18 02:21:58,822 __main__ INFO getting data from srv3
+2026-12-18 02:22:01,325 __main__ INFO getting data from srv4
+2026-12-18 02:22:03,828 __main__ INFO getting data from srv5
+2026-12-18 02:22:06,332 __main__ INFO getting data from srv6
+2026-12-18 02:22:08,835 __main__ INFO getting data from srv7
+2026-12-18 02:22:11,338 __main__ INFO getting data from cli8foo
+2026-12-18 02:22:13,841 __main__ INFO obtaining all client data (1)
+2026-12-18 02:22:13,841 __main__ INFO getting data from srv1
+2026-12-18 02:22:16,345 __main__ INFO getting data from srv2
+2026-12-18 02:22:18,848 __main__ INFO getting data from srv3
+2026-12-18 02:22:21,351 __main__ INFO getting data from srv4
+2026-12-18 02:22:23,854 __main__ INFO getting data from srv5
+2026-12-18 02:22:26,357 __main__ INFO getting data from srv6
+2026-12-18 02:22:28,860 __main__ INFO getting data from srv7
+2026-12-18 02:22:31,363 __main__ INFO getting data from cli8foo
+2026-12-18 02:22:33,866 __main__ INFO obtaining all client data (2)
+2026-12-18 02:22:33,866 __main__ INFO getting data from srv1
+2026-12-18 02:22:36,370 __main__ INFO getting data from srv2
+2026-12-18 02:22:38,873 __main__ INFO getting data from srv3
+2026-12-18 02:22:41,376 __main__ INFO getting data from srv4
+2026-12-18 02:22:43,879 __main__ INFO getting data from srv5
+2026-12-18 02:22:46,381 __main__ INFO getting data from srv6
+2026-12-18 02:22:48,884 __main__ INFO getting data from srv7
+2026-12-18 02:22:51,387 __main__ INFO getting data from cli8foo
+2026-12-18 02:22:53,891 __main__ INFO obtaining all client data (3)
+2026-12-18 02:22:53,891 __main__ INFO getting data from srv1
+2026-12-18 02:22:56,394 __main__ INFO getting data from srv2
+2026-12-18 02:22:58,897 __main__ INFO getting data from srv3
+2026-12-18 02:23:01,400 __main__ INFO getting data from srv4
+2026-12-18 02:23:03,903 __main__ INFO getting data from srv5
+2026-12-18 02:23:06,406 __main__ INFO getting data from srv6
+2026-12-18 02:23:08,909 __main__ INFO getting data from srv7
+2026-12-18 02:23:11,412 __main__ INFO getting data from cli8foo
+2026-12-18 02:23:13,916 TADA INFO assertion 8, l3-msg by 'root' with 0400 permission: client data verified, passed
+2026-12-18 02:23:13,916 __main__ INFO publishing 'four' on l3-msg by pub4 (0400) root as foo
+2026-12-18 02:23:14,416 __main__ INFO publishing 'five' on l3-msg by pub5 (0400) root as foo
+2026-12-18 02:23:14,917 __main__ INFO publishing 'six' on l3-msg by pub6 (0400) root as foo
+2026-12-18 02:23:15,418 __main__ INFO publishing 'seven' on l3-msg by pub7 (0400) root as foo
+2026-12-18 02:23:15,919 __main__ INFO obtaining all client data (0)
+2026-12-18 02:23:15,919 __main__ INFO getting data from srv1
+2026-12-18 02:23:18,423 __main__ INFO getting data from srv2
+2026-12-18 02:23:20,927 __main__ INFO getting data from srv3
+2026-12-18 02:23:23,430 __main__ INFO getting data from srv4
+2026-12-18 02:23:25,933 __main__ INFO getting data from srv5
+2026-12-18 02:23:28,437 __main__ INFO getting data from srv6
+2026-12-18 02:23:30,940 __main__ INFO getting data from srv7
+2026-12-18 02:23:33,443 __main__ INFO getting data from cli8foo
+2026-12-18 02:23:35,947 __main__ INFO obtaining all client data (1)
+2026-12-18 02:23:35,947 __main__ INFO getting data from srv1
+2026-12-18 02:23:38,450 __main__ INFO getting data from srv2
+2026-12-18 02:23:40,953 __main__ INFO getting data from srv3
+2026-12-18 02:23:43,457 __main__ INFO getting data from srv4
+2026-12-18 02:23:45,960 __main__ INFO getting data from srv5
+2026-12-18 02:23:48,463 __main__ INFO getting data from srv6
+2026-12-18 02:23:50,966 __main__ INFO getting data from srv7
+2026-12-18 02:23:53,469 __main__ INFO getting data from cli8foo
+2026-12-18 02:23:55,972 __main__ INFO obtaining all client data (2)
+2026-12-18 02:23:55,972 __main__ INFO getting data from srv1
+2026-12-18 02:23:58,476 __main__ INFO getting data from srv2
+2026-12-18 02:24:00,979 __main__ INFO getting data from srv3
+2026-12-18 02:24:03,482 __main__ INFO getting data from srv4
+2026-12-18 02:24:05,984 __main__ INFO getting data from srv5
+2026-12-18 02:24:08,487 __main__ INFO getting data from srv6
+2026-12-18 02:24:10,990 __main__ INFO getting data from srv7
+2026-12-18 02:24:13,493 __main__ INFO getting data from cli8foo
+2026-12-18 02:24:15,997 __main__ INFO obtaining all client data (3)
+2026-12-18 02:24:15,997 __main__ INFO getting data from srv1
+2026-12-18 02:24:18,501 __main__ INFO getting data from srv2
+2026-12-18 02:24:21,004 __main__ INFO getting data from srv3
+2026-12-18 02:24:23,507 __main__ INFO getting data from srv4
+2026-12-18 02:24:26,010 __main__ INFO getting data from srv5
+2026-12-18 02:24:28,513 __main__ INFO getting data from srv6
+2026-12-18 02:24:31,016 __main__ INFO getting data from srv7
+2026-12-18 02:24:33,519 __main__ INFO getting data from cli8foo
+2026-12-18 02:24:36,022 TADA INFO assertion 9, l3-msg by 'root' as 'foo' with 0400 permission: client data verified, passed
+2026-12-18 02:24:36,022 __main__ INFO publishing 'four' on l3-msg by pub4 (0400) root as bar
+2026-12-18 02:24:36,523 __main__ INFO publishing 'five' on l3-msg by pub5 (0400) root as bar
+2026-12-18 02:24:37,024 __main__ INFO publishing 'six' on l3-msg by pub6 (0400) root as bar
+2026-12-18 02:24:37,525 __main__ INFO publishing 'seven' on l3-msg by pub7 (0400) root as bar
+2026-12-18 02:24:38,026 __main__ INFO obtaining all client data (0)
+2026-12-18 02:24:38,026 __main__ INFO getting data from srv1
+2026-12-18 02:24:40,530 __main__ INFO getting data from srv2
+2026-12-18 02:24:43,033 __main__ INFO getting data from srv3
+2026-12-18 02:24:45,536 __main__ INFO getting data from srv4
+2026-12-18 02:24:48,040 __main__ INFO getting data from srv5
+2026-12-18 02:24:50,543 __main__ INFO getting data from srv6
+2026-12-18 02:24:53,046 __main__ INFO getting data from srv7
+2026-12-18 02:24:55,549 __main__ INFO getting data from cli8foo
+2026-12-18 02:24:58,053 __main__ INFO obtaining all client data (1)
+2026-12-18 02:24:58,053 __main__ INFO getting data from srv1
+2026-12-18 02:25:00,557 __main__ INFO getting data from srv2
+2026-12-18 02:25:03,060 __main__ INFO getting data from srv3
+2026-12-18 02:25:05,564 __main__ INFO getting data from srv4
+2026-12-18 02:25:08,067 __main__ INFO getting data from srv5
+2026-12-18 02:25:10,570 __main__ INFO getting data from srv6
+2026-12-18 02:25:13,072 __main__ INFO getting data from srv7
+2026-12-18 02:25:15,575 __main__ INFO getting data from cli8foo
+2026-12-18 02:25:18,078 __main__ INFO obtaining all client data (2)
+2026-12-18 02:25:18,078 __main__ INFO getting data from srv1
+2026-12-18 02:25:20,582 __main__ INFO getting data from srv2
+2026-12-18 02:25:23,085 __main__ INFO getting data from srv3
+2026-12-18 02:25:25,587 __main__ INFO getting data from srv4
+2026-12-18 02:25:28,090 __main__ INFO getting data from srv5
+2026-12-18 02:25:30,593 __main__ INFO getting data from srv6
+2026-12-18 02:25:33,096 __main__ INFO getting data from srv7
+2026-12-18 02:25:35,599 __main__ INFO getting data from cli8foo
+2026-12-18 02:25:38,102 __main__ INFO obtaining all client data (3)
+2026-12-18 02:25:38,102 __main__ INFO getting data from srv1
+2026-12-18 02:25:40,605 __main__ INFO getting data from srv2
+2026-12-18 02:25:43,108 __main__ INFO getting data from srv3
+2026-12-18 02:25:45,611 __main__ INFO getting data from srv4
+2026-12-18 02:25:48,114 __main__ INFO getting data from srv5
+2026-12-18 02:25:50,617 __main__ INFO getting data from srv6
+2026-12-18 02:25:53,120 __main__ INFO getting data from srv7
+2026-12-18 02:25:55,622 __main__ INFO getting data from cli8foo
+2026-12-18 02:25:58,126 TADA INFO assertion 10, l3-msg by 'root' as 'bar' with 0400 permission: client data verified, passed
+2026-12-18 02:25:58,126 __main__ INFO publishing 'four' on l3-msg by pub4 (0440) root as bar
+2026-12-18 02:25:58,627 __main__ INFO publishing 'five' on l3-msg by pub5 (0440) root as bar
+2026-12-18 02:25:59,128 __main__ INFO publishing 'six' on l3-msg by pub6 (0440) root as bar
+2026-12-18 02:25:59,629 __main__ INFO publishing 'seven' on l3-msg by pub7 (0440) root as bar
+2026-12-18 02:26:00,130 __main__ INFO obtaining all client data (0)
+2026-12-18 02:26:00,130 __main__ INFO getting data from srv1
+2026-12-18 02:26:02,633 __main__ INFO getting data from srv2
+2026-12-18 02:26:05,136 __main__ INFO getting data from srv3
+2026-12-18 02:26:07,639 __main__ INFO getting data from srv4
+2026-12-18 02:26:10,143 __main__ INFO getting data from srv5
+2026-12-18 02:26:12,646 __main__ INFO getting data from srv6
+2026-12-18 02:26:15,149 __main__ INFO getting data from srv7
+2026-12-18 02:26:17,653 __main__ INFO getting data from cli8foo
+2026-12-18 02:26:20,155 __main__ INFO obtaining all client data (1)
+2026-12-18 02:26:20,156 __main__ INFO getting data from srv1
+2026-12-18 02:26:22,659 __main__ INFO getting data from srv2
+2026-12-18 02:26:25,162 __main__ INFO getting data from srv3
+2026-12-18 02:26:27,665 __main__ INFO getting data from srv4
+2026-12-18 02:26:30,168 __main__ INFO getting data from srv5
+2026-12-18 02:26:32,671 __main__ INFO getting data from srv6
+2026-12-18 02:26:35,174 __main__ INFO getting data from srv7
+2026-12-18 02:26:37,678 __main__ INFO getting data from cli8foo
+2026-12-18 02:26:40,181 __main__ INFO obtaining all client data (2)
+2026-12-18 02:26:40,181 __main__ INFO getting data from srv1
+2026-12-18 02:26:42,684 __main__ INFO getting data from srv2
+2026-12-18 02:26:45,187 __main__ INFO getting data from srv3
+2026-12-18 02:26:47,690 __main__ INFO getting data from srv4
+2026-12-18 02:26:50,193 __main__ INFO getting data from srv5
+2026-12-18 02:26:52,696 __main__ INFO getting data from srv6
+2026-12-18 02:26:55,199 __main__ INFO getting data from srv7
+2026-12-18 02:26:57,702 __main__ INFO getting data from cli8foo
+2026-12-18 02:27:00,205 __main__ INFO obtaining all client data (3)
+2026-12-18 02:27:00,205 __main__ INFO getting data from srv1
+2026-12-18 02:27:02,708 __main__ INFO getting data from srv2
+2026-12-18 02:27:05,211 __main__ INFO getting data from srv3
+2026-12-18 02:27:07,714 __main__ INFO getting data from srv4
+2026-12-18 02:27:10,217 __main__ INFO getting data from srv5
+2026-12-18 02:27:12,721 __main__ INFO getting data from srv6
+2026-12-18 02:27:15,224 __main__ INFO getting data from srv7
+2026-12-18 02:27:17,727 __main__ INFO getting data from cli8foo
+2026-12-18 02:27:20,231 TADA INFO assertion 11, l3-msg by 'root' as 'bar' with 0440 permission: client data verified, passed
+2026-12-18 02:27:20,732 TADA INFO assertion 12, l3-msg by 'foo' as 'bar' results in an error: checking..., passed
+2026-12-18 02:27:20,732 __main__ INFO publishing 'four' on l3-msg by pub4foo (0440)
+2026-12-18 02:27:21,233 __main__ INFO obtaining all client data (0)
+2026-12-18 02:27:21,233 __main__ INFO getting data from srv1
+2026-12-18 02:27:23,736 __main__ INFO getting data from srv2
+2026-12-18 02:27:26,239 __main__ INFO getting data from srv3
+2026-12-18 02:27:28,743 __main__ INFO getting data from srv4
+2026-12-18 02:27:31,246 __main__ INFO getting data from srv5
+2026-12-18 02:27:33,749 __main__ INFO getting data from srv6
+2026-12-18 02:27:36,252 __main__ INFO getting data from srv7
+2026-12-18 02:27:38,755 __main__ INFO getting data from cli8foo
+2026-12-18 02:27:41,259 TADA INFO assertion 13, l3-msg by 'foo' with 0440 permission: client data verified, passed
+2026-12-18 02:27:41,259 __main__ INFO publishing 'four' on l3-msg by pub4bar (0440)
+2026-12-18 02:27:41,760 __main__ INFO obtaining all client data (0)
+2026-12-18 02:27:41,760 __main__ INFO getting data from srv1
+2026-12-18 02:27:44,263 __main__ INFO getting data from srv2
+2026-12-18 02:27:46,766 __main__ INFO getting data from srv3
+2026-12-18 02:27:49,269 __main__ INFO getting data from srv4
+2026-12-18 02:27:51,773 __main__ INFO getting data from srv5
+2026-12-18 02:27:54,275 __main__ INFO getting data from srv6
+2026-12-18 02:27:56,778 __main__ INFO getting data from srv7
+2026-12-18 02:27:59,281 __main__ INFO getting data from cli8foo
+2026-12-18 02:28:01,785 TADA INFO assertion 14, l3-msg by 'bar' with 0440 permission: client data verified, passed
+2026-12-18 02:28:05,289 TADA INFO assertion 15, Blocking client and asynchronous client have the same data: verified, passed
+2026-12-18 02:28:06,791 __main__ INFO publishing 'four' on l3-msg by srv4
+2026-12-18 02:28:07,292 __main__ INFO obtaining all client data (0)
+2026-12-18 02:28:07,292 __main__ INFO getting data from srv1
+2026-12-18 02:28:09,797 __main__ INFO getting data from srv2
+2026-12-18 02:28:12,301 __main__ INFO getting data from srv3
+2026-12-18 02:28:14,804 __main__ INFO getting data from srv4
+2026-12-18 02:28:17,307 __main__ INFO getting data from srv5
+2026-12-18 02:28:19,810 __main__ INFO getting data from srv6
+2026-12-18 02:28:22,313 __main__ INFO getting data from srv7
+2026-12-18 02:28:24,816 __main__ INFO getting data from cli8foo
+2026-12-18 02:28:27,320 TADA INFO assertion 20, l3-msg publish from L1 (srv4): client data verified, passed
+2026-12-18 02:28:27,320 __main__ INFO publishing 'four' on nada by srv4
+2026-12-18 02:28:27,821 __main__ INFO obtaining all client data (0)
+2026-12-18 02:28:27,821 __main__ INFO getting data from srv1
+2026-12-18 02:28:30,324 __main__ INFO getting data from srv2
+2026-12-18 02:28:32,827 __main__ INFO getting data from srv3
+2026-12-18 02:28:35,330 __main__ INFO getting data from srv4
+2026-12-18 02:28:37,833 __main__ INFO getting data from srv5
+2026-12-18 02:28:40,336 __main__ INFO getting data from srv6
+2026-12-18 02:28:42,839 __main__ INFO getting data from srv7
+2026-12-18 02:28:45,342 __main__ INFO getting data from cli8foo
+2026-12-18 02:28:47,845 TADA INFO assertion 21, nada publish from L1 (srv4): client data verified, passed
+2026-12-18 02:28:51,373 TADA INFO assertion 22, Check msg stats in each process: verified, passed
+2026-12-18 02:28:54,907 TADA INFO assertion 23, Check msg client stats in each process: verified, passed
+2026-12-18 02:28:57,410 TADA INFO assertion 16, srv-6 clean up properly after srv-3 exited: checking..., passed
+2026-12-18 02:28:57,411 TADA INFO assertion 17, srv-7 clean up properly after srv-3 exited: checking..., passed
+2026-12-18 02:28:57,411 TADA INFO assertion 18, srv-1 clean up properly after srv-3 exited: checking..., passed
+2026-12-18 02:28:57,411 __main__ INFO starting /tada-src/python/ldms_msg_server.py on ldms-test-ldms_msg_test-5e678b8-node-3 
+2026-12-18 02:29:00,116 __main__ INFO publishing 'seven' on l3-msg by pub7
+2026-12-18 02:29:00,617 __main__ INFO obtaining all client data (0)
+2026-12-18 02:29:00,617 __main__ INFO getting data from srv1
+2026-12-18 02:29:03,120 __main__ INFO getting data from srv2
+2026-12-18 02:29:05,623 __main__ INFO getting data from srv3
+2026-12-18 02:29:08,126 __main__ INFO getting data from srv4
+2026-12-18 02:29:10,629 __main__ INFO getting data from srv5
+2026-12-18 02:29:13,132 __main__ INFO getting data from srv6
+2026-12-18 02:29:15,635 __main__ INFO getting data from srv7
+2026-12-18 02:29:18,139 __main__ INFO getting data from cli8foo
+2026-12-18 02:29:20,642 TADA INFO assertion 19, l3-msg successfully delivered after srv-3 restarted: client data verified, passed
+2026-12-18 02:29:22,144 __main__ INFO getting data from srv1
+2026-12-18 02:29:24,647 __main__ INFO getting data from srv2
+2026-12-18 02:29:27,150 __main__ INFO getting data from srv3
+2026-12-18 02:29:29,653 __main__ INFO getting data from srv4
+2026-12-18 02:29:32,156 __main__ INFO getting data from srv5
+2026-12-18 02:29:34,659 __main__ INFO getting data from srv6
+2026-12-18 02:29:37,162 __main__ INFO getting data from srv7
+2026-12-18 02:29:39,665 __main__ INFO getting data from cli8foo
+2026-12-18 02:29:42,168 TADA INFO assertion 24, Check forged publishing block: client data verified, passed
+2026-12-18 02:29:45,670 TADA INFO assertion 25, pub-5 publish completed with a status after srv-5 disabled msg service: , passed
+2026-12-18 02:29:45,670 __main__ INFO getting data from srv1
+2026-12-18 02:29:48,173 __main__ INFO getting data from srv2
+2026-12-18 02:29:50,676 __main__ INFO getting data from srv3
+2026-12-18 02:29:53,180 __main__ INFO getting data from srv4
+2026-12-18 02:29:55,683 __main__ INFO getting data from srv5
+2026-12-18 02:29:58,186 __main__ INFO getting data from srv6
+2026-12-18 02:30:00,689 __main__ INFO getting data from srv7
+2026-12-18 02:30:03,192 __main__ INFO getting data from cli8foo
+2026-12-18 02:30:05,696 TADA INFO assertion 26, no data get propagated: , passed
+2026-12-18 02:30:06,197 TADA INFO assertion 27, pub-5 synchronously failed to publish afterward: , passed
+2026-12-18 02:30:06,197 __main__ INFO starting /tada-src/python/ldms_msg_publish.py on ldms-test-ldms_msg_test-5e678b8-node-5 
+2026-12-18 02:30:09,402 TADA INFO assertion 28, pub-5-new (new connection) synchronously failed to publish: , passed
+2026-12-18 02:30:09,404 TADA INFO test ldms_msg_test ended
+922391 exited
