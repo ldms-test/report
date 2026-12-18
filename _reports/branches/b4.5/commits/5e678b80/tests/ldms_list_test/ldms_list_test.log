@@ -1,0 +1,62 @@
+Fri Dec 18 01:44:48 AM CST 2026 DEBUG TARGET_PID: 668741
+Fri Dec 18 01:44:48 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/5e678b80//tests/ldms_list_test/ldms_list_test.log
+T_END: 1797580788
+2026-12-18 01:44:49,877 TADA INFO starting test `ldms_list_test`
+2026-12-18 01:44:49,877 TADA INFO   test-id: 02ecf2506f2cd8fbe15b1276a34954fb2c0bf121e6da7832325c322c95ce9735
+2026-12-18 01:44:49,877 TADA INFO   test-suite: LDMSD
+2026-12-18 01:44:49,877 TADA INFO   test-name: ldms_list_test
+2026-12-18 01:44:49,877 TADA INFO   test-user: ldms-test
+2026-12-18 01:44:49,877 TADA INFO   commit-id: 5e678b8043d77e729dd8cd8f8b96fde9a9fa7640
+2026-12-18 01:44:49,878 __main__ INFO -- Get or create the cluster --
+2026-12-18 01:44:58,172 __main__ INFO -- Start daemons --
+2026-12-18 01:45:05,800 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-18 01:45:07,800 __main__ INFO start list_samp.py and list_agg.py interactive sessions
+2026-12-18 01:45:12,206 TADA INFO assertion 1, check list_sampler on list_agg.py: OK, passed
+2026-12-18 01:45:12,207 TADA INFO assertion 2, (1st update) check set1 on list_samp.py: OK, passed
+2026-12-18 01:45:12,207 TADA INFO assertion 3, (1st update) check set3_p on list_samp.py: OK, passed
+2026-12-18 01:45:12,207 TADA INFO assertion 4, (1st update)check set3_c on list_samp.py: OK, passed
+2026-12-18 01:45:12,207 TADA INFO assertion 5, (1st update)check set1 on list_agg.py: OK, passed
+2026-12-18 01:45:12,207 TADA INFO assertion 6, (1st update)check set3_p on list_agg.py: OK, passed
+2026-12-18 01:45:12,207 TADA INFO assertion 7, (1st update)check set3_c on list_agg.py: OK, passed
+2026-12-18 01:45:12,207 __main__ INFO 2nd sampling on the sampler...
+2026-12-18 01:45:14,609 TADA INFO assertion 8, (2nd update) check set1 on list_samp.py: OK, passed
+2026-12-18 01:45:14,609 TADA INFO assertion 9, (2nd update) check set3_p on list_samp.py: OK, passed
+2026-12-18 01:45:14,610 TADA INFO assertion 10, (2nd update) check set3_c on list_samp.py: OK, passed
+2026-12-18 01:45:14,610 __main__ INFO 2nd update on the aggregator...
+2026-12-18 01:45:17,011 TADA INFO assertion 11, (2nd update) check set1 on list_agg.py: OK, passed
+2026-12-18 01:45:17,011 TADA INFO assertion 12, (2nd update) check set3_p on list_agg.py: OK, passed
+2026-12-18 01:45:17,011 TADA INFO assertion 13, (2nd update) check set3_c on list_agg.py: OK, passed
+2026-12-18 01:45:17,011 __main__ INFO 3rd sampling on the sampler...
+2026-12-18 01:45:19,413 TADA INFO assertion 14, (3rd update) check set1 on list_samp.py: OK, passed
+2026-12-18 01:45:19,413 TADA INFO assertion 15, (3rd update) check set3_p on list_samp.py: OK, passed
+2026-12-18 01:45:19,413 TADA INFO assertion 16, (3rd update) check set3_c on list_samp.py: OK, passed
+2026-12-18 01:45:19,413 __main__ INFO 3rd update on the aggregator...
+2026-12-18 01:45:21,815 TADA INFO assertion 17, (3rd update) check set1 on list_agg.py: OK, passed
+2026-12-18 01:45:21,815 TADA INFO assertion 18, (3rd update) check set3_p on list_agg.py: OK, passed
+2026-12-18 01:45:21,815 TADA INFO assertion 19, (3rd update) check set3_c on list_agg.py: OK, passed
+2026-12-18 01:45:21,816 __main__ INFO 4th sampling on the sampler...
+2026-12-18 01:45:24,217 TADA INFO assertion 20, (4th update; list uncahnged) check set1 on list_samp.py: OK, passed
+2026-12-18 01:45:24,217 TADA INFO assertion 21, (4th update; list uncahnged) check set3_p on list_samp.py: OK, passed
+2026-12-18 01:45:24,217 TADA INFO assertion 22, (4th update; list uncahnged) check set3_c on list_samp.py: OK, passed
+2026-12-18 01:45:24,217 __main__ INFO 4th update on the aggregator...
+2026-12-18 01:45:26,619 TADA INFO assertion 23, (4th update; list uncahnged) check set1 on list_agg.py: OK, passed
+2026-12-18 01:45:26,619 TADA INFO assertion 24, (4th update; list uncahnged) check set3_p on list_agg.py: OK, passed
+2026-12-18 01:45:26,619 TADA INFO assertion 25, (4th update; list uncahnged) check set3_c on list_agg.py: OK, passed
+2026-12-18 01:45:26,619 __main__ INFO 5th sampling on the sampler...
+2026-12-18 01:45:29,021 TADA INFO assertion 26, (5th update; list del) check set1 on list_samp.py: OK, passed
+2026-12-18 01:45:29,021 TADA INFO assertion 27, (5th update; list del) check set3_p on list_samp.py: OK, passed
+2026-12-18 01:45:29,021 TADA INFO assertion 28, (5th update; list del) check set3_c on list_samp.py: OK, passed
+2026-12-18 01:45:29,021 __main__ INFO 5th update on the aggregator...
+2026-12-18 01:45:31,423 TADA INFO assertion 29, (5th update; list del) check set1 on list_agg.py: OK, passed
+2026-12-18 01:45:31,423 TADA INFO assertion 30, (5th update; list del) check set3_p on list_agg.py: OK, passed
+2026-12-18 01:45:31,423 TADA INFO assertion 31, (5th update; list del) check set3_c on list_agg.py: OK, passed
+2026-12-18 01:45:31,423 __main__ INFO 6th sampling on the sampler...
+2026-12-18 01:45:33,825 TADA INFO assertion 32, (6th update; list unchanged) check set1 on list_samp.py: OK, passed
+2026-12-18 01:45:33,825 TADA INFO assertion 33, (6th update; list unchanged) check set3_p on list_samp.py: OK, passed
+2026-12-18 01:45:33,825 TADA INFO assertion 34, (6th update; list unchanged) check set3_c on list_samp.py: OK, passed
+2026-12-18 01:45:33,825 __main__ INFO 6th update on the updator...
+2026-12-18 01:45:36,227 TADA INFO assertion 35, (6th update; list unchanged) check set1 on list_agg.py: OK, passed
+2026-12-18 01:45:36,227 TADA INFO assertion 36, (6th update; list unchanged) check set3_p on list_agg.py: OK, passed
+2026-12-18 01:45:36,227 TADA INFO assertion 37, (6th update; list unchanged) check set3_c on list_agg.py: OK, passed
+2026-12-18 01:45:36,229 TADA INFO test ldms_list_test ended
+668741 exited
