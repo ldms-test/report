@@ -1,0 +1,23 @@
+Fri Dec 18 02:15:25 AM CST 2026 DEBUG TARGET_PID: 914800
+Fri Dec 18 02:15:25 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/5e678b80//tests/ldmsd_rail_test/ldmsd_rail_test.log
+T_END: 1797582625
+2026-12-18 02:15:26,312 TADA INFO starting test `ldmsd_rail_test`
+2026-12-18 02:15:26,313 TADA INFO   test-id: 5d5681fb604df31a42295c05e9975a55217f65ee2e3978e4bd1395de23076a01
+2026-12-18 02:15:26,313 TADA INFO   test-suite: LDMSD
+2026-12-18 02:15:26,313 TADA INFO   test-name: ldmsd_rail_test
+2026-12-18 02:15:26,313 TADA INFO   test-user: ldms-test
+2026-12-18 02:15:26,313 TADA INFO   commit-id: 5e678b8043d77e729dd8cd8f8b96fde9a9fa7640
+2026-12-18 02:15:26,313 __main__ INFO -- Get or create the cluster --
+2026-12-18 02:15:38,073 __main__ INFO -- Start daemons --
+2026-12-18 02:15:54,698 root INFO starting python /tada-src/python/ldmsd_rail_srv.py on ldms-test-ldmsd_rail_test-5e678b8-node-2 
+2026-12-18 02:15:56,901 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-18 02:15:59,403 TADA INFO assertion 1, agg2-srv xprt has correct number of rail endpoints (test prdcr_add 'rail' parameter: len == 4, passed
+2026-12-18 02:15:59,904 TADA INFO assertion 2, agg2-srv xprt has correct send quota (test prdcr_add 'quota' parameter): quota: {obj}, passed
+2026-12-18 02:16:01,460 TADA INFO assertion 3, srv-agg2 msg publish: OK, passed
+2026-12-18 02:16:01,961 TADA INFO assertion 4, srv-agg2 msg publish exceeding send quota: checking..., passed
+2026-12-18 02:16:03,463 TADA INFO assertion 5, srv-samp xprt has correct number of rail endpoints: len == 4, passed
+2026-12-18 02:16:03,964 TADA INFO assertion 6, srv-samp xprt has correct send quota (test ldmsd -C option): quota: {obj}, passed
+2026-12-18 02:16:05,509 TADA INFO assertion 7, srv-samp msg publish: OK, passed
+2026-12-18 02:16:06,010 TADA INFO assertion 8, srv-samp msg publish exceeding send quota: checking..., passed
+2026-12-18 02:16:06,011 TADA INFO test ldmsd_rail_test ended
+914800 exited
