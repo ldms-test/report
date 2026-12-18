@@ -1,0 +1,23 @@
+Fri Dec 18 01:23:30 AM CST 2026 DEBUG TARGET_PID: 360210
+Fri Dec 18 01:23:30 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/b33c3228//tests/ldmsd_decomp_static_rowcache_test/ldmsd_decomp_static_rowcache_test.log
+T_END: 1797579510
+/home/ldms-test/var/main/ldms-test/ldmsd_decomp_static_rowcache_test:471: SyntaxWarning: invalid escape sequence '\['
+  VA_RE = re.compile('([^[]+)\[(.*)\]')
+2026-12-18 01:23:31,556 TADA INFO starting test `ldmsd_decomp_static_rowcache_test`
+2026-12-18 01:23:31,556 TADA INFO   test-id: eed370eacd014a2eed08135d45f05cc20a43fdb2a051aa36add5aed8bff5b61d
+2026-12-18 01:23:31,556 TADA INFO   test-suite: LDMSD
+2026-12-18 01:23:31,556 TADA INFO   test-name: ldmsd_decomp_static_rowcache_test
+2026-12-18 01:23:31,556 TADA INFO   test-user: ldms-test
+2026-12-18 01:23:31,556 TADA INFO   commit-id: b33c3228a15514f9da390a1f3a2407660e1c92a3
+2026-12-18 01:23:31,556 __main__ INFO -- Get or create the cluster --
+2026-12-18 01:23:50,577 __main__ INFO -- Start daemons --
+2026-12-18 01:24:31,200 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-18 01:25:23,801 TADA INFO assertion 1, `static` decomposition, ldms_test_small_op sos schema check: OK, passed
+2026-12-18 01:25:23,801 TADA INFO assertion 2, `static` decomposition, ldms_test_small_op csv schema check: OK, passed
+2026-12-18 01:25:23,801 TADA INFO assertion 3, `static` decomposition, ldms_test_small_op kafka schema check: OK, passed
+2026-12-18 01:25:23,802 TADA INFO assertion 4, `static` decomposition, ldms_test_small_op sos data check: OK, passed
+2026-12-18 01:25:23,803 TADA INFO assertion 5, `static` decomposition, ldms_test_small_op csv data check: OK, passed
+2026-12-18 01:25:23,803 TADA INFO assertion 6, `static` decomposition, ldms_test_small_op kafka data check: OK, passed
+2026-12-18 01:25:23,803 TADA INFO test ldmsd_decomp_static_rowcache_test ended
+2026-12-18 01:25:23,804 TADA INFO test ldmsd_decomp_static_rowcache_test ended
+360210 exited
