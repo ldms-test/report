@@ -1,0 +1,25 @@
+Fri Dec 18 02:33:44 AM CST 2026 DEBUG TARGET_PID: 1024883
+Fri Dec 18 02:33:44 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/b33c3228//tests/setgroup_test/setgroup_test.log
+T_END: 1797583724
+2026-12-18 02:33:45,544 TADA INFO starting test `setgroup_test`
+2026-12-18 02:33:45,544 TADA INFO   test-id: 49b86ce41694e22a6f98e5c03c6cb361303e2e659d8a2c0e744dc890c8f1bf99
+2026-12-18 02:33:45,544 TADA INFO   test-suite: LDMSD
+2026-12-18 02:33:45,544 TADA INFO   test-name: setgroup_test
+2026-12-18 02:33:45,544 TADA INFO   test-user: ldms-test
+2026-12-18 02:33:45,544 TADA INFO   commit-id: b33c3228a15514f9da390a1f3a2407660e1c92a3
+2026-12-18 02:33:45,544 __main__ INFO -- Get or create the cluster --
+2026-12-18 02:33:59,407 __main__ INFO -- Start daemons --
+2026-12-18 02:34:17,387 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-18 02:34:22,387 __main__ INFO -- ldms_ls to agg-2 --
+2026-12-18 02:34:22,485 TADA INFO assertion 1, ldms_ls grp on agg-2: dir result verified, passed
+2026-12-18 02:34:25,156 TADA INFO assertion 2, members on agg-2 are being updated: data verified, passed
+2026-12-18 02:34:25,156 __main__ INFO -- Removing test_2 from grp --
+2026-12-18 02:34:25,627 TADA INFO assertion 3, test_2 is removed fom grp on sampler: expect {'node-1/grp', 'node-1/test_1'}, got {'node-1/grp', 'node-1/test_1'}, passed
+2026-12-18 02:34:29,886 TADA INFO assertion 4, test_2 is removed from grp on agg-1: expect {'node-1/grp', 'node-1/test_1'}, got {'node-1/grp', 'node-1/test_1'}, passed
+2026-12-18 02:34:34,138 TADA INFO assertion 5, test_2 is removed from grp on agg-2: expect {'node-1/grp', 'node-1/test_1'}, got {'node-1/grp', 'node-1/test_1'}, passed
+2026-12-18 02:34:38,138 __main__ INFO -- Adding test_2 back into grp --
+2026-12-18 02:34:38,690 TADA INFO assertion 6, test_2 is added back to grp on sampler: expect {'node-1/grp', 'node-1/test_1', 'node-1/test_2'}, got {'node-1/grp', 'node-1/test_1', 'node-1/test_2'}, passed
+2026-12-18 02:34:43,032 TADA INFO assertion 7, test_2 is added back to grp on agg-1: expect {'node-1/grp', 'node-1/test_1', 'node-1/test_2'}, got {'node-1/grp', 'node-1/test_1', 'node-1/test_2'}, passed
+2026-12-18 02:34:45,372 TADA INFO assertion 8, test_2 is added back to grp on agg-2: expect {'node-1/grp', 'node-1/test_1', 'node-1/test_2'}, got {'node-1/grp', 'node-1/test_1', 'node-1/test_2'}, passed
+2026-12-18 02:34:47,374 TADA INFO test setgroup_test ended
+1024883 exited
