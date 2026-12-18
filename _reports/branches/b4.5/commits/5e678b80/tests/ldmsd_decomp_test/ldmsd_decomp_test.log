@@ -1,0 +1,51 @@
+Fri Dec 18 01:50:16 AM CST 2026 DEBUG TARGET_PID: 743744
+Fri Dec 18 01:50:16 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/b4.5/report/_reports/branches/b4.5/commits/5e678b80//tests/ldmsd_decomp_test/ldmsd_decomp_test.log
+T_END: 1797581116
+2026-12-18 01:50:17,356 TADA INFO starting test `ldmsd_decomp_test`
+2026-12-18 01:50:17,356 TADA INFO   test-id: 516b28fa8f7c6a2428db905f257d6b285cb2e1cd715ce59b8d6d6c324eeee70b
+2026-12-18 01:50:17,356 TADA INFO   test-suite: LDMSD
+2026-12-18 01:50:17,356 TADA INFO   test-name: ldmsd_decomp_test
+2026-12-18 01:50:17,357 TADA INFO   test-user: ldms-test
+2026-12-18 01:50:17,357 TADA INFO   commit-id: 5e678b8043d77e729dd8cd8f8b96fde9a9fa7640
+2026-12-18 01:50:17,357 __main__ INFO -- Get or create the cluster --
+2026-12-18 01:50:36,925 __main__ INFO -- Start daemons --
+2026-12-18 01:51:17,253 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-18 01:52:01,918 TADA INFO assertion 1, `as_is` decomposition, test_sampler_7e8c63d sos schema check: OK, passed
+2026-12-18 01:52:01,918 TADA INFO assertion 2, `as_is` decomposition, test_sampler_5102c39 sos schema check: OK, passed
+2026-12-18 01:52:01,918 TADA INFO assertion 3, `as_is` decomposition, record_sampler_e1f021f sos schema check: OK, passed
+2026-12-18 01:52:01,918 TADA INFO assertion 4, `static` decomposition, test_list_33de7d6 sos schema check: OK, passed
+2026-12-18 01:52:01,918 TADA INFO assertion 5, `static` decomposition, fill sos schema check: OK, passed
+2026-12-18 01:52:01,918 TADA INFO assertion 6, `static` decomposition, filter sos schema check: OK, passed
+2026-12-18 01:52:01,918 TADA INFO assertion 7, `as_is` decomposition, test_sampler_7e8c63d csv schema check: OK, passed
+2026-12-18 01:52:01,919 TADA INFO assertion 8, `as_is` decomposition, test_sampler_5102c39 csv schema check: OK, passed
+2026-12-18 01:52:01,919 TADA INFO assertion 9, `as_is` decomposition, record_sampler_e1f021f csv schema check: OK, passed
+2026-12-18 01:52:01,919 TADA INFO assertion 10, `static` decomposition, test_list_33de7d6 csv schema check: OK, passed
+2026-12-18 01:52:01,919 TADA INFO assertion 11, `static` decomposition, fill csv schema check: OK, passed
+2026-12-18 01:52:01,919 TADA INFO assertion 12, `static` decomposition, filter csv schema check: OK, passed
+2026-12-18 01:52:01,919 TADA INFO assertion 13, `as_is` decomposition, test_sampler_7e8c63d kafka schema check: OK, passed
+2026-12-18 01:52:01,919 TADA INFO assertion 14, `as_is` decomposition, test_sampler_5102c39 kafka schema check: OK, passed
+2026-12-18 01:52:01,920 TADA INFO assertion 15, `as_is` decomposition, record_sampler_e1f021f kafka schema check: OK, passed
+2026-12-18 01:52:01,920 TADA INFO assertion 16, `static` decomposition, test_list_33de7d6 kafka schema check: OK, passed
+2026-12-18 01:52:01,920 TADA INFO assertion 17, `static` decomposition, fill kafka schema check: OK, passed
+2026-12-18 01:52:01,920 TADA INFO assertion 18, `static` decomposition, filter kafka schema check: OK, passed
+2026-12-18 01:52:01,921 TADA INFO assertion 19, `as_is` decomposition, test_sampler_7e8c63d sos data check: OK, passed
+2026-12-18 01:52:01,922 TADA INFO assertion 20, `as_is` decomposition, test_sampler_5102c39 sos data check: OK, passed
+2026-12-18 01:52:01,942 TADA INFO assertion 21, `as_is` decomposition, record_sampler_e1f021f sos data check: OK, passed
+2026-12-18 01:52:01,944 TADA INFO assertion 22, `static` decomposition, test_list_33de7d6 sos data check: OK, passed
+2026-12-18 01:52:01,947 TADA INFO assertion 23, `static` decomposition, fill sos data check: OK, passed
+2026-12-18 01:52:01,947 TADA INFO assertion 24, `static` decomposition, filter sos data check: OK, passed
+2026-12-18 01:52:01,948 TADA INFO assertion 25, `as_is` decomposition, test_sampler_7e8c63d csv data check: OK, passed
+2026-12-18 01:52:01,949 TADA INFO assertion 26, `as_is` decomposition, test_sampler_5102c39 csv data check: OK, passed
+2026-12-18 01:52:01,972 TADA INFO assertion 27, `as_is` decomposition, record_sampler_e1f021f csv data check: OK, passed
+2026-12-18 01:52:01,977 TADA INFO assertion 28, `static` decomposition, test_list_33de7d6 csv data check: OK, passed
+2026-12-18 01:52:01,979 TADA INFO assertion 29, `static` decomposition, fill csv data check: OK, passed
+2026-12-18 01:52:01,980 TADA INFO assertion 30, `static` decomposition, filter csv data check: OK, passed
+2026-12-18 01:52:01,980 TADA INFO assertion 31, `as_is` decomposition, test_sampler_7e8c63d kafka data check: OK, passed
+2026-12-18 01:52:01,980 TADA INFO assertion 32, `as_is` decomposition, test_sampler_5102c39 kafka data check: OK, passed
+2026-12-18 01:52:01,987 TADA INFO assertion 33, `as_is` decomposition, record_sampler_e1f021f kafka data check: OK, passed
+2026-12-18 01:52:01,988 TADA INFO assertion 34, `static` decomposition, test_list_33de7d6 kafka data check: OK, passed
+2026-12-18 01:52:01,989 TADA INFO assertion 35, `static` decomposition, fill kafka data check: OK, passed
+2026-12-18 01:52:01,990 TADA INFO assertion 36, `static` decomposition, filter kafka data check: OK, passed
+2026-12-18 01:52:01,990 TADA INFO test ldmsd_decomp_test ended
+2026-12-18 01:52:01,992 TADA INFO test ldmsd_decomp_test ended
+743744 exited
