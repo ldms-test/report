@@ -1,0 +1,17 @@
+Fri Dec 18 02:26:45 AM CST 2026 DEBUG TARGET_PID: 978445
+Fri Dec 18 02:26:45 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/b33c3228//tests/papi_store_test/papi_store_test.log
+T_END: 1797583305
+2026-12-18 02:26:46,605 TADA INFO starting test `papi_store_test`
+2026-12-18 02:26:46,606 TADA INFO   test-id: b53df4fab196b080a6df61058292d84db2304c74f8af3d377a6b6849c6e87abc
+2026-12-18 02:26:46,606 TADA INFO   test-suite: LDMSD
+2026-12-18 02:26:46,606 TADA INFO   test-name: papi_store_test
+2026-12-18 02:26:46,606 TADA INFO   test-user: ldms-test
+2026-12-18 02:26:46,606 TADA INFO   commit-id: b33c3228a15514f9da390a1f3a2407660e1c92a3
+2026-12-18 02:26:46,606 __main__ INFO -- Get or create the cluster --
+2026-12-18 02:26:58,790 __main__ INFO -- Start daemons --
+2026-12-18 02:27:41,425 TADA INFO assertion 1, Every job in the input data is represented in the output: {1, 2, 3, 4} = {1, 2, 3, 4}, passed
+2026-12-18 02:27:41,426 TADA INFO assertion 2, Every event in every job results in a separate row in the output: verified, passed
+2026-12-18 02:27:41,426 TADA INFO assertion 3, The schema name in the output matches the event name: verified, passed
+2026-12-18 02:27:41,426 TADA INFO assertion 4, Each rank in the job results in a row per event in the output: verified, passed
+2026-12-18 02:27:41,427 TADA INFO test papi_store_test ended
+978445 exited
