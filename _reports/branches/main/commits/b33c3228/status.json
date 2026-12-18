@@ -3,11 +3,11 @@ layout: none
 type: status_json
 branch: main
 ldmsCommitId: b33c3228a15514f9da390a1f3a2407660e1c92a3
-testCommitId: 
+testCommitId: 9ed53794975f85655e4a67a62f0c9a684142dc08
 ldmsCommitId8: b33c3228
-testCommitId8: 
-status: "building"
-ts: 1797577254
+testCommitId8: 9ed53794
+status: "testing"
+ts: 1797577610
 ---
 
 {% include status.json %}
