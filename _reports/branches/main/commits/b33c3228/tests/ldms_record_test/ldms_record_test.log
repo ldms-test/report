@@ -1,0 +1,62 @@
+Fri Dec 18 02:12:32 AM CST 2026 DEBUG TARGET_PID: 889795
+Fri Dec 18 02:12:32 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/b33c3228//tests/ldms_record_test/ldms_record_test.log
+T_END: 1797582452
+2026-12-18 02:12:33,467 TADA INFO starting test `ldms_record_test`
+2026-12-18 02:12:33,467 TADA INFO   test-id: 69da546020ea9b17cf22d1e2e3c2e509f51416b7b7c0b5d73c3adcc7b292b141
+2026-12-18 02:12:33,468 TADA INFO   test-suite: LDMSD
+2026-12-18 02:12:33,468 TADA INFO   test-name: ldms_record_test
+2026-12-18 02:12:33,468 TADA INFO   test-user: ldms-test
+2026-12-18 02:12:33,468 TADA INFO   commit-id: b33c3228a15514f9da390a1f3a2407660e1c92a3
+2026-12-18 02:12:33,468 __main__ INFO -- Get or create the cluster --
+2026-12-18 02:12:41,779 __main__ INFO -- Start daemons --
+2026-12-18 02:12:49,366 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-18 02:12:51,366 __main__ INFO start record_samp.py and record_agg.py interactive sessions
+2026-12-18 02:12:55,773 TADA INFO assertion 1, check record_sampler on record_agg.py: OK, passed
+2026-12-18 02:12:55,773 TADA INFO assertion 2, (1st update) check set1 on record_samp.py: OK, passed
+2026-12-18 02:12:55,773 TADA INFO assertion 3, (1st update) check set3_p on record_samp.py: OK, passed
+2026-12-18 02:12:55,773 TADA INFO assertion 4, (1st update) check set3_c on record_samp.py: OK, passed
+2026-12-18 02:12:55,773 TADA INFO assertion 5, (1st update) check set1 on record_agg.py: OK, passed
+2026-12-18 02:12:55,774 TADA INFO assertion 6, (1st update) check set3_p on record_agg.py: OK, passed
+2026-12-18 02:12:55,774 TADA INFO assertion 7, (1st update) check set3_c on record_agg.py: OK, passed
+2026-12-18 02:12:55,774 __main__ INFO 2nd sampling on the sampler...
+2026-12-18 02:12:58,175 TADA INFO assertion 8, (2nd update) check set1 on record_samp.py: OK, passed
+2026-12-18 02:12:58,175 TADA INFO assertion 9, (2nd update) check set3_p on record_samp.py: OK, passed
+2026-12-18 02:12:58,176 TADA INFO assertion 10, (2nd update) check set3_c on record_samp.py: OK, passed
+2026-12-18 02:12:58,176 __main__ INFO 2nd update on the aggregator...
+2026-12-18 02:13:00,577 TADA INFO assertion 11, (2nd update) check set1 on record_agg.py: OK, passed
+2026-12-18 02:13:00,577 TADA INFO assertion 12, (2nd update) check set3_p on record_agg.py: OK, passed
+2026-12-18 02:13:00,578 TADA INFO assertion 13, (2nd update) check set3_c on record_agg.py: OK, passed
+2026-12-18 02:13:00,578 __main__ INFO 3rd sampling on the sampler...
+2026-12-18 02:13:02,979 TADA INFO assertion 14, (3rd update) check set1 on record_samp.py: OK, passed
+2026-12-18 02:13:02,979 TADA INFO assertion 15, (3rd update) check set3_p on record_samp.py: OK, passed
+2026-12-18 02:13:02,980 TADA INFO assertion 16, (3rd update) check set3_c on record_samp.py: OK, passed
+2026-12-18 02:13:02,980 __main__ INFO 3rd update on the aggregator...
+2026-12-18 02:13:05,381 TADA INFO assertion 17, (3rd update) check set1 on record_agg.py: OK, passed
+2026-12-18 02:13:05,381 TADA INFO assertion 18, (3rd update) check set3_p on record_agg.py: OK, passed
+2026-12-18 02:13:05,382 TADA INFO assertion 19, (3rd update) check set3_c on record_agg.py: OK, passed
+2026-12-18 02:13:05,382 __main__ INFO 4th sampling on the sampler...
+2026-12-18 02:13:07,783 TADA INFO assertion 20, (4th update; record uncahnged) check set1 on record_samp.py: OK, passed
+2026-12-18 02:13:07,783 TADA INFO assertion 21, (4th update; record uncahnged) check set3_p on record_samp.py: OK, passed
+2026-12-18 02:13:07,783 TADA INFO assertion 22, (4th update; record uncahnged) check set3_c on record_samp.py: OK, passed
+2026-12-18 02:13:07,783 __main__ INFO 4th update on the aggregator...
+2026-12-18 02:13:10,185 TADA INFO assertion 23, (4th update; record uncahnged) check set1 on record_agg.py: OK, passed
+2026-12-18 02:13:10,185 TADA INFO assertion 24, (4th update; record uncahnged) check set3_p on record_agg.py: OK, passed
+2026-12-18 02:13:10,185 TADA INFO assertion 25, (4th update; record uncahnged) check set3_c on record_agg.py: OK, passed
+2026-12-18 02:13:10,185 __main__ INFO 5th sampling on the sampler...
+2026-12-18 02:13:12,587 TADA INFO assertion 26, (5th update; record del) check set1 on record_samp.py: OK, passed
+2026-12-18 02:13:12,587 TADA INFO assertion 27, (5th update; record del) check set3_p on record_samp.py: OK, passed
+2026-12-18 02:13:12,587 TADA INFO assertion 28, (5th update; record del) check set3_c on record_samp.py: OK, passed
+2026-12-18 02:13:12,587 __main__ INFO 5th update on the aggregator...
+2026-12-18 02:13:14,989 TADA INFO assertion 29, (5th update; record del) check set1 on record_agg.py: OK, passed
+2026-12-18 02:13:14,989 TADA INFO assertion 30, (5th update; record del) check set3_p on record_agg.py: OK, passed
+2026-12-18 02:13:14,989 TADA INFO assertion 31, (5th update; record del) check set3_c on record_agg.py: OK, passed
+2026-12-18 02:13:14,989 __main__ INFO 6th sampling on the sampler...
+2026-12-18 02:13:17,390 TADA INFO assertion 32, (6th update; record unchanged) check set1 on record_samp.py: OK, passed
+2026-12-18 02:13:17,391 TADA INFO assertion 33, (6th update; record unchanged) check set3_p on record_samp.py: OK, passed
+2026-12-18 02:13:17,391 TADA INFO assertion 34, (6th update; record unchanged) check set3_c on record_samp.py: OK, passed
+2026-12-18 02:13:17,391 __main__ INFO 6th update on the updator...
+2026-12-18 02:13:19,792 TADA INFO assertion 35, (6th update; record unchanged) check set1 on record_agg.py: OK, passed
+2026-12-18 02:13:19,793 TADA INFO assertion 36, (6th update; record unchanged) check set3_p on record_agg.py: OK, passed
+2026-12-18 02:13:19,793 TADA INFO assertion 37, (6th update; record unchanged) check set3_c on record_agg.py: OK, passed
+2026-12-18 02:13:19,794 TADA INFO test ldms_record_test ended
+889795 exited
