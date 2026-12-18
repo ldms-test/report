@@ -1,0 +1,38 @@
+Fri Dec 18 01:31:13 AM CST 2026 DEBUG TARGET_PID: 497384
+Fri Dec 18 01:31:13 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/b33c3228//tests/ldmsd_qgroup_test/ldmsd_qgroup_test.log
+T_END: 1797579973
+2026-12-18 01:31:14,502 TADA INFO starting test `ldmsd_qgroup_test`
+2026-12-18 01:31:14,502 TADA INFO   test-id: 572b958503ff8f7446de1a05783a684c83d11fc1363b0ae4e855b97e0a5c6f82
+2026-12-18 01:31:14,502 TADA INFO   test-suite: LDMSD
+2026-12-18 01:31:14,502 TADA INFO   test-name: ldmsd_qgroup_test
+2026-12-18 01:31:14,502 TADA INFO   test-user: ldms-test
+2026-12-18 01:31:14,502 TADA INFO   commit-id: b33c3228a15514f9da390a1f3a2407660e1c92a3
+2026-12-18 01:31:14,503 __main__ INFO -- Get or create the cluster --
+2026-12-18 01:31:39,602 __main__ INFO -- Start daemons --
+2026-12-18 01:32:59,609 __main__ INFO ... wait a bit to make sure daemons are up
+2026-12-18 01:33:02,818 root INFO starting python /tada-src/python/ldms_qgroup_app.py on ldms-test-ldmsd_qgroup_test-b33c322-samp1 
+2026-12-18 01:33:05,021 root INFO starting python /tada-src/python/ldms_qgroup_app.py on ldms-test-ldmsd_qgroup_test-b33c322-samp2 
+2026-12-18 01:33:07,224 root INFO starting python /tada-src/python/ldms_qgroup_app.py on ldms-test-ldmsd_qgroup_test-b33c322-samp3 
+2026-12-18 01:33:09,428 root INFO starting python /tada-src/python/ldms_qgroup_app.py on ldms-test-ldmsd_qgroup_test-b33c322-samp4 
+2026-12-18 01:33:11,631 root INFO starting python /tada-src/python/ldms_qgroup_app.py on ldms-test-ldmsd_qgroup_test-b33c322-samp5 
+2026-12-18 01:33:13,834 root INFO starting python /tada-src/python/ldms_qgroup_app.py on ldms-test-ldmsd_qgroup_test-b33c322-samp6 
+2026-12-18 01:33:17,037 __main__ INFO -- starting app publisher --
+2026-12-18 01:33:20,041 __main__ INFO -- Wait a minute to get data flow (without limit) --
+2026-12-18 01:34:41,054 __main__ INFO -- Wait a minute to get data flow (with limit) --
+2026-12-18 01:35:41,054 __main__ INFO -- stopping app publisher --
+2026-12-18 01:35:44,058 __main__ INFO -- wait a bit to make sure the published data is flushed --
+2026-12-18 01:35:49,059 __main__ INFO -- collecting logs --
+2026-12-18 01:35:49,438 TADA INFO assertion 1, Throughput without limit: bps: 1769.33, OK, passed
+2026-12-18 01:35:49,438 TADA INFO assertion 2, Data received after quota: OK, passed
+2026-12-18 01:35:49,439 TADA INFO assertion 3, Throughput with limit: bps: 714.15, OK, passed
+2026-12-18 01:35:49,439 TADA INFO assertion 4, Check data loss: No data missing, passed
+2026-12-18 01:35:49,439 TADA INFO assertion 5, Check starvation: OK, passed
+2026-12-18 01:35:49,439 __main__ INFO -- ramp up app1 for saturation test --
+2026-12-18 01:35:49,940 __main__ INFO -- starting app1 publisher again (for saturation test) --
+2026-12-18 01:35:50,441 __main__ INFO -- Wait a minute to get data flow (with limit) --
+2026-12-18 01:36:50,441 __main__ INFO -- stopping app1 publisher --
+2026-12-18 01:36:51,942 __main__ INFO -- reading stream dump --
+2026-12-18 01:36:52,001 __main__ INFO -- calculating bps --
+2026-12-18 01:36:52,004 TADA INFO assertion 6, Single publisher saturation test: good saturation bps: 483.2 in expected range [409.6, 512.0] (cfg_bps: 768.0), passed
+2026-12-18 01:36:52,006 TADA INFO test ldmsd_qgroup_test ended
+497384 exited
