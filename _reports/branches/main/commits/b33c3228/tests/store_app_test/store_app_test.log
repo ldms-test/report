@@ -1,0 +1,20 @@
+Fri Dec 18 02:41:44 AM CST 2026 DEBUG TARGET_PID: 1100125
+Fri Dec 18 02:41:44 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/b33c3228//tests/store_app_test/store_app_test.log
+T_END: 1797584204
+2026-12-18 02:41:46,230 TADA INFO starting test `store_app_test`
+2026-12-18 02:41:46,231 TADA INFO   test-id: 9137784435dc77b56be5ad5b2b18dc9aec5e74e835118856da0d5c1fa9945b38
+2026-12-18 02:41:46,231 TADA INFO   test-suite: LDMSD
+2026-12-18 02:41:46,231 TADA INFO   test-name: store_app_test
+2026-12-18 02:41:46,231 TADA INFO   test-user: ldms-test
+2026-12-18 02:41:46,231 TADA INFO   commit-id: b33c3228a15514f9da390a1f3a2407660e1c92a3
+2026-12-18 02:41:46,231 __main__ INFO -- Get or create the cluster --
+2026-12-18 02:42:03,881 __main__ INFO -- Preparing job script & programs --
+2026-12-18 02:42:04,065 __main__ INFO -- Start daemons --
+2026-12-18 02:42:44,411 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-18 02:42:49,412 __main__ INFO -- Submitting jobs --
+2026-12-18 02:42:49,479 __main__ INFO job_one: 1
+2026-12-18 02:42:54,541 __main__ INFO job_two: 2
+2026-12-18 02:43:05,116 __main__ INFO Verifying data ...
+2026-12-18 02:44:01,183 TADA INFO assertion 1, Verify data: sos data is not empty and sos data < ldms_ls data, passed
+2026-12-18 02:44:01,184 TADA INFO test store_app_test ended
+1100125 exited
