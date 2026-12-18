@@ -1,0 +1,21 @@
+Fri Dec 18 02:31:17 AM CST 2026 DEBUG TARGET_PID: 1006135
+Fri Dec 18 02:31:17 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/b33c3228//tests/quick_set_add_rm_test/quick_set_add_rm_test.log
+T_END: 1797583577
+2026-12-18 02:31:18,619 TADA INFO starting test `quick_set_add_rm_test`
+2026-12-18 02:31:18,619 TADA INFO   test-id: cda14a3fdcb6d7a9a0c2e48d6fe539118f9475198419fd8af15d42b5111ccd09
+2026-12-18 02:31:18,619 TADA INFO   test-suite: LDMSD
+2026-12-18 02:31:18,619 TADA INFO   test-name: quick_set_add_rm_test
+2026-12-18 02:31:18,619 TADA INFO   test-user: ldms-test
+2026-12-18 02:31:18,619 TADA INFO   commit-id: b33c3228a15514f9da390a1f3a2407660e1c92a3
+2026-12-18 02:31:18,620 __main__ INFO -- Get or create the cluster --
+2026-12-18 02:31:30,357 __main__ INFO -- Start samp.py --
+2026-12-18 02:31:35,461 TADA INFO assertion 1, start samp.py: prompt checked, passed
+2026-12-18 02:31:35,461 __main__ INFO -- Start daemons --
+2026-12-18 02:31:43,725 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-18 02:31:49,299 TADA INFO assertion 2, verify data: verified, passed
+2026-12-18 02:31:53,232 TADA INFO assertion 3, samp.py adds set1 / verify data: verified, passed
+2026-12-18 02:31:57,012 TADA INFO assertion 4, samp.py removes set1 / verify data: verified, passed
+2026-12-18 02:32:00,775 TADA INFO assertion 5, samp.py quickly adds and removes set2 / verify data: verified, passed
+2026-12-18 02:32:05,826 TADA INFO assertion 6, agg-1 log stays empty: verified, passed
+2026-12-18 02:32:05,828 TADA INFO test quick_set_add_rm_test ended
+1006135 exited
