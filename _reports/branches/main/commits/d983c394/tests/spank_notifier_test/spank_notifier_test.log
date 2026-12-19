@@ -1,0 +1,81 @@
+Sat Dec 19 02:38:50 AM CST 2026 DEBUG TARGET_PID: 522040
+Sat Dec 19 02:38:50 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/d983c394//tests/spank_notifier_test/spank_notifier_test.log
+T_END: 1797670430
+2026-12-19 02:38:51,839 TADA INFO starting test `spank_notifier_test`
+2026-12-19 02:38:51,839 TADA INFO   test-id: 541375fa406a9462f7f549b4c1eb2f8c273254ede1b7c81c0c4fd7897008b79d
+2026-12-19 02:38:51,839 TADA INFO   test-suite: Slurm_Plugins
+2026-12-19 02:38:51,839 TADA INFO   test-name: spank_notifier_test
+2026-12-19 02:38:51,839 TADA INFO   test-user: ldms-test
+2026-12-19 02:38:51,840 TADA INFO   commit-id: d983c394253a69fafc28c8b6441f21c0d4aa7ac6
+2026-12-19 02:38:51,840 __main__ INFO -- Create the cluster --
+2026-12-19 02:39:17,420 __main__ INFO -- Cleanup output --
+2026-12-19 02:39:17,566 __main__ INFO -- Test bad plugstack config --
+2026-12-19 02:39:17,566 __main__ INFO Starting slurm ...
+2026-12-19 02:39:23,031 __main__ INFO Starting slurm ... OK
+2026-12-19 02:39:43,231 __main__ INFO -- Submitting job with num_tasks 4 --
+2026-12-19 02:39:43,287 __main__ INFO   jobid = 1
+2026-12-19 02:39:43,383 __main__ INFO -- Submitting job with num_tasks 4 --
+2026-12-19 02:39:43,437 __main__ INFO   jobid = 2
+2026-12-19 02:39:43,539 __main__ INFO -- Submitting job with num_tasks 4 --
+2026-12-19 02:39:43,594 __main__ INFO   jobid = 3
+2026-12-19 02:39:43,696 __main__ INFO -- Submitting job with num_tasks 4 --
+2026-12-19 02:39:43,750 __main__ INFO   jobid = 4
+2026-12-19 02:39:50,849 TADA INFO assertion 60, Bad config does not affect jobs: jobs verified, passed
+2026-12-19 02:39:50,849 __main__ INFO Killin slurm ...
+2026-12-19 02:39:52,146 __main__ INFO Killin slurm ... OK
+2026-12-19 02:40:12,146 __main__ INFO -- Start daemons --
+2026-12-19 02:40:16,070 __main__ INFO Starting slurm ... OK
+2026-12-19 02:40:36,170 __main__ INFO -- Submitting job with no stream listener --
+2026-12-19 02:40:36,275 __main__ INFO -- Submitting job with num_tasks 8 --
+2026-12-19 02:40:36,335 __main__ INFO   jobid = 5
+2026-12-19 02:40:51,773 TADA INFO assertion 0, Missing stream listener on node-1 does not affect job execution: job output file created, passed
+2026-12-19 02:40:51,774 TADA INFO assertion 1, Missing stream listener on node-2 does not affect job execution: job output file created, passed
+2026-12-19 02:41:13,146 __main__ INFO -- Submitting job with listener --
+2026-12-19 02:41:13,243 __main__ INFO -- Submitting job with num_tasks 1 --
+2026-12-19 02:41:13,295 __main__ INFO   jobid = 6
+2026-12-19 02:41:13,401 __main__ INFO -- Submitting job with num_tasks 2 --
+2026-12-19 02:41:13,453 __main__ INFO   jobid = 7
+2026-12-19 02:41:13,552 __main__ INFO -- Submitting job with num_tasks 4 --
+2026-12-19 02:41:13,604 __main__ INFO   jobid = 8
+2026-12-19 02:41:13,704 __main__ INFO -- Submitting job with num_tasks 8 --
+2026-12-19 02:41:13,766 __main__ INFO   jobid = 9
+2026-12-19 02:41:13,865 __main__ INFO -- Submitting job with num_tasks 27 --
+2026-12-19 02:41:13,922 __main__ INFO   jobid = 10
+2026-12-19 02:41:34,315 __main__ INFO -- Verifying Events --
+2026-12-19 02:41:34,316 TADA INFO assertion 2, 1-task job: first event is 'init': `init` verified, passed
+2026-12-19 02:41:34,316 TADA INFO assertion 3, 1-task job: 'step_init' event contains subscriber data: `init` subscriber_data verified, passed
+2026-12-19 02:41:34,316 TADA INFO assertion 4, 1-task job: second event is 'task_init_priv': `task_init_priv` verified, passed
+2026-12-19 02:41:34,316 TADA INFO assertion 5, 1-task job: third event is 'task_exit': `task_exit` verified, passed
+2026-12-19 02:41:34,316 TADA INFO assertion 6, 1-task job: fourth event is 'exit': `exit` verified, passed
+2026-12-19 02:41:34,316 TADA INFO assertion 7, 2-task job: first event is 'init': `init` verified, passed
+2026-12-19 02:41:34,317 TADA INFO assertion 8, 2-task job: 'step_init' event contains subscriber data: `init` subscriber_data verified, passed
+2026-12-19 02:41:34,317 TADA INFO assertion 9, 2-task job: second event is 'task_init_priv': `task_init_priv` verified, passed
+2026-12-19 02:41:34,317 TADA INFO assertion 10, 2-task job: third event is 'task_exit': `task_exit` verified, passed
+2026-12-19 02:41:34,317 TADA INFO assertion 11, 2-task job: fourth event is 'exit': `exit` verified, passed
+2026-12-19 02:41:34,317 TADA INFO assertion 12, 4-task job: first event is 'init': `init` verified, passed
+2026-12-19 02:41:34,317 TADA INFO assertion 13, 4-task job: 'step_init' event contains subscriber data: `init` subscriber_data verified, passed
+2026-12-19 02:41:34,317 TADA INFO assertion 14, 4-task job: second event is 'task_init_priv': `task_init_priv` verified, passed
+2026-12-19 02:41:34,318 TADA INFO assertion 15, 4-task job: third event is 'task_exit': `task_exit` verified, passed
+2026-12-19 02:41:34,318 TADA INFO assertion 16, 4-task job: fourth event is 'exit': `exit` verified, passed
+2026-12-19 02:41:34,318 TADA INFO assertion 17, 8-task job: first event is 'init': `init` verified, passed
+2026-12-19 02:41:34,318 TADA INFO assertion 18, 8-task job: 'step_init' event contains subscriber data: `init` subscriber_data verified, passed
+2026-12-19 02:41:34,318 TADA INFO assertion 19, 8-task job: second event is 'task_init_priv': `task_init_priv` verified, passed
+2026-12-19 02:41:34,318 TADA INFO assertion 20, 8-task job: third event is 'task_exit': `task_exit` verified, passed
+2026-12-19 02:41:34,318 TADA INFO assertion 21, 8-task job: fourth event is 'exit': `exit` verified, passed
+2026-12-19 02:41:34,319 TADA INFO assertion 22, 27-task job: first event is 'init': `init` verified, passed
+2026-12-19 02:41:34,319 TADA INFO assertion 23, 27-task job: 'step_init' event contains subscriber data: `init` subscriber_data verified, passed
+2026-12-19 02:41:34,319 TADA INFO assertion 24, 27-task job: second event is 'task_init_priv': `task_init_priv` verified, passed
+2026-12-19 02:41:34,319 TADA INFO assertion 25, 27-task job: third event is 'task_exit': `task_exit` verified, passed
+2026-12-19 02:41:34,319 TADA INFO assertion 26, 27-task job: fourth event is 'exit': `exit` verified, passed
+2026-12-19 02:41:34,319 __main__ INFO job 7 multi-tenant with dict_keys([6])
+2026-12-19 02:41:34,319 __main__ INFO job 10 multi-tenant with dict_keys([6, 7])
+2026-12-19 02:41:34,319 __main__ INFO job 10 multi-tenant with dict_keys([8])
+2026-12-19 02:41:34,319 __main__ INFO job 10 multi-tenant with dict_keys([9])
+2026-12-19 02:41:34,319 __main__ INFO job 9 multi-tenant with dict_keys([10])
+2026-12-19 02:41:34,320 TADA INFO assertion 50, Multi-tenant verification: Multi-tenant jobs found, passed
+2026-12-19 02:41:34,419 __main__ INFO -- Submitting job that crashes listener --
+2026-12-19 02:41:34,477 __main__ INFO   jobid = 11
+2026-12-19 02:41:44,591 TADA INFO assertion 51, Killing stream listener does not affect job execution on node-1: job output file created, passed
+2026-12-19 02:41:44,644 TADA INFO assertion 52, Killing stream listener does not affect job execution on node-2: job output file created, passed
+2026-12-19 02:41:44,645 TADA INFO test spank_notifier_test ended
+522040 exited
