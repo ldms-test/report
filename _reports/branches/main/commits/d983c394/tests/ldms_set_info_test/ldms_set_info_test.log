@@ -1,0 +1,27 @@
+Sat Dec 19 02:14:16 AM CST 2026 DEBUG TARGET_PID: 403834
+Sat Dec 19 02:14:16 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/d983c394//tests/ldms_set_info_test/ldms_set_info_test.log
+T_END: 1797668956
+2026-12-19 02:14:31,585 TADA INFO starting test `ldms_set_info_test`
+2026-12-19 02:14:31,585 TADA INFO   test-id: 0013daca78f9573b5922a923bf0ea2b7162340a980a318d4997ea81d7b7b88e3
+2026-12-19 02:14:31,585 TADA INFO   test-suite: LDMSD
+2026-12-19 02:14:31,585 TADA INFO   test-name: ldms_set_info_test
+2026-12-19 02:14:31,586 TADA INFO   test-user: ldms-test
+2026-12-19 02:14:31,586 TADA INFO   commit-id: d983c394253a69fafc28c8b6441f21c0d4aa7ac6
+2026-12-19 02:14:31,586 TADA INFO assertion 1, Adding set info key value pairs : -, passed
+2026-12-19 02:14:31,586 TADA INFO assertion 2, Reset value of an existing pair : -, passed
+2026-12-19 02:14:31,587 TADA INFO assertion 3, Get a value : -, passed
+2026-12-19 02:14:31,587 TADA INFO assertion 4, Unset a pair : -, passed
+2026-12-19 02:14:31,587 TADA INFO assertion 5, Traverse the local set info : -, passed
+2026-12-19 02:14:31,587 TADA INFO assertion 6, Verifying the set info at the 1st level : -, passed
+2026-12-19 02:14:31,587 TADA INFO assertion 7, Server resetting a key : -, passed
+2026-12-19 02:14:31,587 TADA INFO assertion 8, Server unset a key : -, passed
+2026-12-19 02:14:31,587 TADA INFO assertion 9, Server add a key : -, passed
+2026-12-19 02:14:31,587 TADA INFO assertion 10, Adding a key : -, passed
+2026-12-19 02:14:31,588 TADA INFO assertion 11, Add a key that is already in the remote list : -, passed
+2026-12-19 02:14:31,588 TADA INFO assertion 12, Unset a key that appears in both local and remote list : -, passed
+2026-12-19 02:14:31,588 TADA INFO assertion 13, Verifying the set_info at the 2nd level : -, passed
+2026-12-19 02:14:31,588 TADA INFO assertion 14, Test set info propagation: resetting a key on the set origin : -, passed
+2026-12-19 02:14:31,588 TADA INFO assertion 15, Test set info propagation: unsetting a key on the set origin : -, passed
+2026-12-19 02:14:31,588 TADA INFO assertion 16, Test set info propagation: adding a key on the set origin : -, passed
+2026-12-19 02:14:31,590 TADA INFO test ldms_set_info_test ended
+403834 exited
