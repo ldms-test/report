@@ -1,0 +1,19 @@
+Sat Dec 19 01:13:37 AM CST 2026 DEBUG TARGET_PID: 136342
+Sat Dec 19 01:13:37 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/d983c394//tests/ldmsd_auth_test/ldmsd_auth_test.log
+T_END: 1797665317
+2026-12-19 01:13:38,538 TADA INFO starting test `ldmsd_auth_test`
+2026-12-19 01:13:38,538 TADA INFO   test-id: 9906245f00e897276b5ebab794b8302eeb7bd7825ef702093d9a22b180396dc0
+2026-12-19 01:13:38,539 TADA INFO   test-suite: LDMSD
+2026-12-19 01:13:38,539 TADA INFO   test-name: ldmsd_auth_test
+2026-12-19 01:13:38,539 TADA INFO   test-user: ldms-test
+2026-12-19 01:13:38,539 TADA INFO   commit-id: d983c394253a69fafc28c8b6441f21c0d4aa7ac6
+2026-12-19 01:13:38,539 __main__ INFO -- Get or create the cluster --
+2026-12-19 01:13:59,468 __main__ INFO -- Start daemons --
+2026-12-19 01:14:57,783 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-19 01:15:02,882 TADA INFO assertion 1, root@agg-2(dom3) ldms_ls to agg-2:10000: see all sets, passed
+2026-12-19 01:15:02,982 TADA INFO assertion 2, user@agg-2(dom3) ldms_ls to agg-2:10000: see only meminfo, passed
+2026-12-19 01:15:03,077 TADA INFO assertion 3, root@headnode(dom4) ldms_ls to agg-2:10001: see all sets, passed
+2026-12-19 01:15:03,174 TADA INFO assertion 4, user@headnode(dom4) ldms_ls to agg-2:10001: see only meminfo, passed
+2026-12-19 01:15:03,227 TADA INFO assertion 5, root@headnode(dom4) ldms_ls to agg-11:10000: connection rejected, passed
+2026-12-19 01:15:03,228 TADA INFO test ldmsd_auth_test ended
+136342 exited
