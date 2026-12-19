@@ -1,0 +1,22 @@
+Sat Dec 19 02:13:31 AM CST 2026 DEBUG TARGET_PID: 400520
+Sat Dec 19 02:13:31 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/d983c394//tests/ldms_schema_digest_test/ldms_schema_digest_test.log
+T_END: 1797668911
+2026-12-19 02:13:32,283 TADA INFO starting test `ldms_schema_digest_test`
+2026-12-19 02:13:32,283 TADA INFO   test-id: ac34be47d4cbec2c48dab1474c9e01e36f2cf005a43466f5e8d71e053371e262
+2026-12-19 02:13:32,283 TADA INFO   test-suite: LDMSD
+2026-12-19 02:13:32,283 TADA INFO   test-name: ldms_schema_digest_test
+2026-12-19 02:13:32,283 TADA INFO   test-user: ldms-test
+2026-12-19 02:13:32,283 TADA INFO   commit-id: d983c394253a69fafc28c8b6441f21c0d4aa7ac6
+2026-12-19 02:13:32,284 __main__ INFO -- Get or create the cluster --
+2026-12-19 02:13:44,118 __main__ INFO -- Start daemons --
+2026-12-19 02:13:59,736 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-19 02:14:04,830 TADA INFO assertion 1, No schema digest from ldms_ls -v sampler: verified, passed
+2026-12-19 02:14:04,923 TADA INFO assertion 2, Schema digest from ldms_ls -vv sampler is not empty: verified, passed
+2026-12-19 02:14:05,019 TADA INFO assertion 3, Schema digest from ldms_ls -vv agg-1 is not empty: verified, passed
+2026-12-19 02:14:05,152 TADA INFO assertion 4, Schema digest from Python ldms dir agg-1 is not empty: verified, passed
+2026-12-19 02:14:05,153 TADA INFO assertion 5, Schema digest from Python ldms lokoup agg-1 is not empty: verified, passed
+2026-12-19 02:14:05,153 TADA INFO assertion 6, All digests of the same set are the same: , passed
+2026-12-19 02:14:07,521 TADA INFO assertion 7, Sets of same schema yield the same digest: check, passed
+2026-12-19 02:14:07,521 TADA INFO assertion 8, Different schema (1-off metric) yield different digest: check, passed
+2026-12-19 02:14:07,522 TADA INFO test ldms_schema_digest_test ended
+400520 exited
