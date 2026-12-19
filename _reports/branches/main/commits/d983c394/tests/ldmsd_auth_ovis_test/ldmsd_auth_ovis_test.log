@@ -1,0 +1,18 @@
+Sat Dec 19 01:13:04 AM CST 2026 DEBUG TARGET_PID: 134244
+Sat Dec 19 01:13:04 AM CST 2026 DEBUG LOG_FILE: /home/ldms-test/var/main/report/_reports/branches/main/commits/d983c394//tests/ldmsd_auth_ovis_test/ldmsd_auth_ovis_test.log
+T_END: 1797665284
+2026-12-19 01:13:05,010 TADA INFO starting test `ldmsd_auth_ovis_test`
+2026-12-19 01:13:05,010 TADA INFO   test-id: 2014849a6ef10f0490cbeb3f6e8d0b42785c2ccd74ced2396188d0838baf7e41
+2026-12-19 01:13:05,010 TADA INFO   test-suite: LDMSD
+2026-12-19 01:13:05,011 TADA INFO   test-name: ldmsd_auth_ovis_test
+2026-12-19 01:13:05,011 TADA INFO   test-user: ldms-test
+2026-12-19 01:13:05,011 TADA INFO   commit-id: d983c394253a69fafc28c8b6441f21c0d4aa7ac6
+2026-12-19 01:13:05,011 __main__ INFO -- Get or create the cluster --
+2026-12-19 01:13:15,124 __main__ INFO -- Start daemons --
+2026-12-19 01:13:23,113 __main__ INFO ... wait a bit to make sure ldmsd's are up
+2026-12-19 01:13:28,164 TADA INFO assertion 1, ldms_ls with auth none: verified, passed
+2026-12-19 01:13:28,217 TADA INFO assertion 2, ldms_ls with wrong secret: verified, passed
+2026-12-19 01:13:28,314 TADA INFO assertion 3, ldms_ls 'dir' with right secret: verified, passed
+2026-12-19 01:13:28,496 TADA INFO assertion 4, ldms_ls 'read' with right secret: verified, passed
+2026-12-19 01:13:28,499 TADA INFO test ldmsd_auth_ovis_test ended
+134244 exited
